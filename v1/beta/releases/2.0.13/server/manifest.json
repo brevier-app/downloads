@@ -1,0 +1,36 @@
+{
+  "version": "2.0.13",
+  "notes": "# Beta 1.0.13 · November 2026\n\n## Things that read differently\n- Spacing in both apps follows one 4-pixel step. In a chat, the header, the messages and the box you type in share one margin, and the chat's lines end where its text ends.\n\n## Things that behave better\n- The menu-bar app checks that the server code installed on your Mac matches the app before it starts or restarts the server. If they differ, it shows its attention icon, says so in plain words and starts nothing; the next update puts the code right.\n- Web pages an agent's browser opens run inside Chrome's own sandbox.\n\n## Computer use\n- Computer use can look at, but no longer change or type into, the server's code, its install folder, your launch agents, Brevier's apps and the programs the server starts.\n- Installs whose settings file never named the terminal setting now get computer use's own walled terminal, as new installs already do: an agent types into a Terminal window of its own, never into yours. Inside it, ssh, sudo, git push over https, open, osascript and launchctl are refused. To turn it off, set \"runTerminal\" to \"off\" in the config/hands.json file and restart the server; the server says which way it is set when it starts.\n",
+  "pub_date": "2026-11-30T22:59:27Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.13/Brevier-Server_2.0.13_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbURNK3ZNS2todDIvdjg4MEx5eUk4TW9PS2hpazZDVy9Xd3NkVVk5VHBzVkYvR1cybjdTVWhiaTBNV3NmZWgrblRvTStPUHp5SUllU1l0bUU1U1YrZzQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYwNzk1NjcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTNfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpKNjVQTkp6M0hGUTlHRTVFM0JwZVdobkZzY3VKTnBSUUxIRzF3a3RLSlNKSDZEc3JiZVRUL1ZPYXFITzhjbE0yVEFQWEU2elhjYVhRNzdGRGpZalJBZz09Cg==",
+      "size": 53312483,
+      "sha256": "3ea88bfd44acb6455818cfb1147c9af1d4d8f96665327593edfce201f1ea4ed8"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.13/Brevier-Server_2.0.13_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbEpGbU1kZWliQlNHUUxPUzZzQTdBd1p6L0VPZ292VEx6ZXFROUdVQTZ1V1JIYXEwUlcxckJTZkxFMkdQaXllbWRhaGNwa2ZyKzdtM1h0TTNpb1JQZ2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYwNzk1NjcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTNfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmhZbDl4UWFZYzFwTk9mdmhsS1NLdGtsZWJHdldxYUJsS2FqWElYUVF0Q01ZNERiSFIyNDF4SS9DU0dSWklFRElheGUvNlVnL3RRRHBmdWxyREtCUUF3PT0K",
+      "size": 54745272,
+      "sha256": "2b8579d1e5656ffe1815a641486af2f8c7fafde8731746f103542391a488ba5b"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "server",
+    "name": "Beta 1.0.13",
+    "sequence": 9,
+    "signed_at": "2026-12-01T19:50:32Z",
+    "expires_at": "2027-01-30T19:50:32Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 9,
+    "min_macos": "13.0"
+  }
+}
