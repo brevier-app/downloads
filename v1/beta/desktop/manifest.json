@@ -1,22 +1,22 @@
 {
-  "version": "2.0.13",
-  "notes": "# Beta 1.0.13 · November 2026\n\n## Things that read differently\n- Spacing in both apps follows one 4-pixel step. In a chat, the header, the messages and the box you type in share one margin, and the chat's lines end where its text ends.\n\n## Things that behave better\n- The menu-bar app checks that the server code installed on your Mac matches the app before it starts or restarts the server. If they differ, it shows its attention icon, says so in plain words and starts nothing; the next update puts the code right.\n- Web pages an agent's browser opens run inside Chrome's own sandbox.\n\n## Computer use\n- Computer use can look at, but no longer change or type into, the server's code, its install folder, your launch agents, Brevier's apps and the programs the server starts.\n- Installs whose settings file never named the terminal setting now get computer use's own walled terminal, as new installs already do: an agent types into a Terminal window of its own, never into yours. Inside it, ssh, sudo, git push over https, open, osascript and launchctl are refused. To turn it off, set \"runTerminal\" to \"off\" in the config/hands.json file and restart the server; the server says which way it is set when it starts.\n",
-  "pub_date": "2026-11-30T22:59:27Z",
+  "version": "2.0.15",
+  "notes": "# Beta 1.0.15 · December 2026\n\n## New things you can do\n- Trust a computer-use run: Trust this run, beside Stop the run while you watch one, lets its everyday steps go ahead without approval cards. Payments, anything sent to Canvas, risky terminal commands, logging out or locking the screen, and anything it can't read clearly still ask. Ask first turns the cards back on.\n- Make trusting the default in Settings, under Agents. It covers runs you ask for in a chat or on Telegram; runs a routine or another agent starts still ask first.\n\n## Things that behave better\n- When the menu-bar app finds the installed server code no longer matches it, it can now repair it: Repair server code puts back the app's own copy and keeps the changed one beside it. Stop services stops Brevier without running the changed code.\n- Each routine keeps its own count of runs, even when two routines use the same steps.\n- When you reply to an agent's message, its quoted words no longer count as your own request when routines are suggested.\n\n## Computer use\n- Agents can open and read Canvas. Anything that could send something to Canvas, such as submitting, posting, replying, uploading, answering a quiz or typing on a page, always waits for your approval, even when you asked for it.\n- The address bar opens only web addresses: an agent can't run a script there, on Canvas or anywhere else.\n",
+  "pub_date": "2026-12-02T11:03:46Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.13/Brevier_2.0.13_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaC9tTEVQd2tGVlg4UHV5VTN4c0piTEhibW1YWit1elpwTmR0OUc2RnhsdWJ2cDhBNGg3Q2Y0L1dLU2lZbERVb25NNm1VQjBaUlVLTkxnN3EvRkl3QTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYwNzk1NjcJZmlsZTpCcmV2aWVyXzIuMC4xM19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Cm0xaU91UmR2YUNiSzNSNHpXcm5yWkdjTUpZSDJiOHFwd3M1NjU4V2lTbjZpUnI4MmExcGlLbmZxUCt4Yy8vUk1HdVFsWlRJWDk0V0pNZU52L2NaQ0FnPT0K",
-      "size": 5288849,
-      "sha256": "c41b63b7b0468b5853e8a02953af050064cf3351ef0a18ba54cddf6173c0a60d"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.15/Brevier_2.0.15_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcXhEZ1NVSE9KdUQ5VzBSeHV4VU1rSFNoTUIxUTdQZlVqZ1VDMHN1TWhtejJEYnZyY0NIalFQZ3hOdThXV0NjVngxR2FyWExGWWtFTHdHakkxUU9OZ2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyMDk0MjYJZmlsZTpCcmV2aWVyXzIuMC4xNV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClNqVDg2dHJYcTdhdHdXT3c1VEloTnpjM2JTYmx0M21oYWh2OEd5S3FWbFN1ZWdvMi95S2VSa3RUMFRHWmlkcG5KL05rZ0JnMVFtNmMzMWRlUHNXVUNRPT0K",
+      "size": 5293999,
+      "sha256": "a4ba086a1abfdc5607591e368d0f94086023ef2acd4e5afa325bc736476db923"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "desktop",
-    "name": "Beta 1.0.13",
-    "sequence": 9,
-    "signed_at": "2026-12-01T19:50:32Z",
-    "expires_at": "2027-01-30T19:50:32Z",
+    "name": "Beta 1.0.15",
+    "sequence": 10,
+    "signed_at": "2026-12-02T19:28:42Z",
+    "expires_at": "2027-01-31T19:28:42Z",
     "update_from": {
       "kind": "any"
     },
