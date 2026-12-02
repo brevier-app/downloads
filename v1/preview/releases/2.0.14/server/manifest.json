@@ -1,0 +1,36 @@
+{
+  "version": "2.0.14",
+  "notes": "# Beta 1.0.14 · December 2026\n\n## Things that behave better\n- Approving a routine an agent suggested from your own requests now starts it: the agent named on the card runs it on the card's schedule, inside its usual rules, and stays quiet when there is nothing to report. Before, approving one of these failed and asked you to check that the server was online.\n- When the server turns an approval down, the card says why in plain words.\n- Messages one agent sends another, and messages you forward to an agent, are never counted as your own requests when routines are suggested.\n\n## Computer use\n- When an agent types a web address, a suggestion the browser adds from your history is removed before Return, so the page that opens is the one it typed. The same goes for any one-line field that completes as you type.\n",
+  "pub_date": "2026-12-02T04:18:07Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.14/Brevier-Server_2.0.14_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbGFRUCtaeldGVkE3Y2dLVCt2VUFid3FreHV2SkFPSGpEQU1RRHF4UjdqeURITDB3UU1QemtPNmszaGl3U2QrZkRKdXQ4aGdKWnY4SElmdEFkRWxOd3c9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYxODUwODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTRfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpJOXdYOXUvUkFIQytQV3k3dW91VnNlU3JaUm1oZW0wZXI1V0xuKzUxZ0FlRmZEYzZaMFpLY0JJcFFlMXRYVmRzZVVDeDFLVUd0MGp5ajIwTWVFdzdDQT09Cg==",
+      "size": 53369005,
+      "sha256": "aa93006251b790152e37c558bda0f67f714bb02bea8faaea3953466cba514a61"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.14/Brevier-Server_2.0.14_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb3A4bFZsWFVmd255bzJuaWU5Mm5ZRUl5clpYR1dlTGtrc1M3Q01Uckt0RnNyc2NVa1NCWThpczU4Q3JnOXlYSjI4MGJNRC9pQyt1R3I1UWs4cnVId009CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYxODUwODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTRfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjhUd2JNVTNSNFBicjlxRDBqTEVLRUd2MUJvYkZpTG13dzRCRkp0WnhMSEJ6Q3VWc1BaOFE4bVFoNThjRUMxYmlHUU1ib1Bqdzc2SStreUtyaDZNSEJBPT0K",
+      "size": 54811323,
+      "sha256": "06947e4975a1c47798b98c561624f7fb69aaa71dcc5a7f5d3edd2cb3d8d18092"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.14",
+    "sequence": 14,
+    "signed_at": "2026-12-02T04:18:07Z",
+    "expires_at": "2027-01-31T04:18:07Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 9,
+    "min_macos": "13.0"
+  }
+}
