@@ -1,0 +1,28 @@
+{
+  "version": "2.0.15",
+  "notes": "# Beta 1.0.15 · December 2026\n\n## New things you can do\n- Trust a computer-use run: Trust this run, beside Stop the run while you watch one, lets its everyday steps go ahead without approval cards. Payments, anything sent to Canvas, risky terminal commands, logging out or locking the screen, and anything it can't read clearly still ask. Ask first turns the cards back on.\n- Make trusting the default in Settings, under Agents. It covers runs you ask for in a chat or on Telegram; runs a routine or another agent starts still ask first.\n\n## Things that behave better\n- When the menu-bar app finds the installed server code no longer matches it, it can now repair it: Repair server code puts back the app's own copy and keeps the changed one beside it. Stop services stops Brevier without running the changed code.\n- Each routine keeps its own count of runs, even when two routines use the same steps.\n- When you reply to an agent's message, its quoted words no longer count as your own request when routines are suggested.\n\n## Computer use\n- Agents can open and read Canvas. Anything that could send something to Canvas, such as submitting, posting, replying, uploading, answering a quiz or typing on a page, always waits for your approval, even when you asked for it.\n- The address bar opens only web addresses: an agent can't run a script there, on Canvas or anywhere else.\n",
+  "pub_date": "2026-12-02T11:03:46Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.15/Brevier_2.0.15_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcXhEZ1NVSE9KdUQ5VzBSeHV4VU1rSFNoTUIxUTdQZlVqZ1VDMHN1TWhtejJEYnZyY0NIalFQZ3hOdThXV0NjVngxR2FyWExGWWtFTHdHakkxUU9OZ2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyMDk0MjYJZmlsZTpCcmV2aWVyXzIuMC4xNV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClNqVDg2dHJYcTdhdHdXT3c1VEloTnpjM2JTYmx0M21oYWh2OEd5S3FWbFN1ZWdvMi95S2VSa3RUMFRHWmlkcG5KL05rZ0JnMVFtNmMzMWRlUHNXVUNRPT0K",
+      "size": 5293999,
+      "sha256": "a4ba086a1abfdc5607591e368d0f94086023ef2acd4e5afa325bc736476db923"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.15",
+    "sequence": 15,
+    "signed_at": "2026-12-02T11:03:46Z",
+    "expires_at": "2027-01-31T11:03:46Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
