@@ -1,0 +1,36 @@
+{
+  "version": "2.0.15",
+  "notes": "# Beta 1.0.15 · December 2026\n\n## New things you can do\n- Trust a computer-use run: Trust this run, beside Stop the run while you watch one, lets its everyday steps go ahead without approval cards. Payments, anything sent to Canvas, risky terminal commands, logging out or locking the screen, and anything it can't read clearly still ask. Ask first turns the cards back on.\n- Make trusting the default in Settings, under Agents. It covers runs you ask for in a chat or on Telegram; runs a routine or another agent starts still ask first.\n\n## Things that behave better\n- When the menu-bar app finds the installed server code no longer matches it, it can now repair it: Repair server code puts back the app's own copy and keeps the changed one beside it. Stop services stops Brevier without running the changed code.\n- Each routine keeps its own count of runs, even when two routines use the same steps.\n- When you reply to an agent's message, its quoted words no longer count as your own request when routines are suggested.\n\n## Computer use\n- Agents can open and read Canvas. Anything that could send something to Canvas, such as submitting, posting, replying, uploading, answering a quiz or typing on a page, always waits for your approval, even when you asked for it.\n- The address bar opens only web addresses: an agent can't run a script there, on Canvas or anywhere else.\n",
+  "pub_date": "2026-12-02T11:03:46Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.15/Brevier-Server_2.0.15_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdjlzM09ScTMyUzA1UEFkcnFCcFFvUStIU0NYZ285VzYrZVFmUGY2TTJVN0hkcWJIQkNxSFg1TlJGWjBsenl1dXZYb2twcXA3LzVWc0E5ZTQwbjBkUUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyMDk0MjYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTVfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpmS2t2ekJDRGJIL2lFOEVNbDA3UXhCK0dsT3B4cUt2ZWxVeUQrSjFGVUhhSGdlVUVHdU5HM3RMa0R0WGJlNGNVMlRxQ2Y3SHdZM2ZvOHREYk9mYjdCdz09Cg==",
+      "size": 53408663,
+      "sha256": "25600852eecf18dd2641b31bcd2f80d6c6e97c305e25945a66d10dab9d8692c1"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.15/Brevier-Server_2.0.15_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqak9PS1F3WWpNTDg0M1N3R0l3Q0doVld0bHdHc0VOd3ZHT2YzM21jdTcrUXA3UUdlOVBGWVdpS2VFTnNDY2FUa3RGZFpxSFA5VFhyNjh1WjI5Q0pjUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyMDk0MjYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTVfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjJydEl0WmV4ZW8xaWxScmZzTVcyOU41aTIvK1B1QjlqOUVkN3hWODFPaTBpVkpIVkltcUpSemNsSXM3dzR1bW9nWEJ5WW5wZEQxSVRFSDgzam4wOENRPT0K",
+      "size": 54849298,
+      "sha256": "a9e0c4c5c452715dc64b4337e7a6866b4c554c500716ba82c2cc3f93122fb8bc"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.15",
+    "sequence": 15,
+    "signed_at": "2026-12-02T11:03:46Z",
+    "expires_at": "2027-01-31T11:03:46Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 9,
+    "min_macos": "13.0"
+  }
+}
