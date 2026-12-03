@@ -1,0 +1,28 @@
+{
+  "version": "2.0.16",
+  "notes": "# Beta 1.0.16 · December 2026\n\n## New things you can do\n- Agents can open an email's attachment. An agent that may read your email can save one attachment of a message it has listed and read it: text, PDFs and images, up to 25 MB. Word, Excel and PowerPoint files, archives and web pages are refused for now. A download that takes longer than 90 seconds stops and says so.\n- Answer a computer-use step where you watch it: a step waiting for your OK now shows its card at the top of the run's live view, with the same Approve and Decline as in your inbox.\n\n## Things that read differently\n- The steps of a computer-use run read newest first. The five latest show; the earlier ones fold under a line that says how many there are and how many were auto-approved, failed or are uncertain.\n- A card that appears while Trust this run is on says why it still asks.\n\n## Things that behave better\n- Approve, Decline and Trust this run ignore a click for half a second after they appear or move, scrolling included, and tell you why, so a quick second click can't approve the next step or trust a run by accident. Ask first always works at once.\n- The Routines page and a routine's run history count its runs the same way.\n\n## Computer use\n- Trust this run now also lets a program typed by its full path go ahead, such as /usr/local/bin/pdftotext report.pdf out.txt. Moving or renaming files still asks.\n- Anything that looks like a payment asks, whether or not Trust this run is on: buttons such as Donate, Subscribe, Pay now and Transfer, a Send beside an amount, and Approve, Sign or Confirm on a row or box that names a payment. Trust this run never approves a booking, and changing a Mac account's password always asks. Everyday mail and file buttons, and buttons that close a box, don't ask just because a payment is mentioned nearby.\n- Terminal lines that can't be read plainly now ask: a command tucked inside another, a wildcard in place of a command's name, trap, coproc, a function being defined, and feeding a file to a shell or to Python or Node. A look-alike spelling of a command, or zsh's shorthand for its path, is treated as the command it really runs. Opening an app, a script or a shortcut file with open asks; opening a document in Preview or TextEdit, or a folder, does not.\n- The terminal that computer use works in can no longer read or change Brevier's and Claude's own working files, Claude Code's settings, or other browsers' profiles, and can't reach other Claude sessions on the Mac.\n- Because of that, inside a computer-use run: cloning a repository that contains a .claude folder fails, and switching or pulling a branch leaves the files in that folder as they were; npx can only run tools a project has already installed; on a Mac where ~/.config, ~/.cache or ~/.local doesn't exist yet, they can't be created. Do those steps once in your own Terminal.\n",
+  "pub_date": "2026-12-03T11:03:46Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.16/Brevier_2.0.16_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbVY3T0JhcERXUFQxbDJvSzFQNGJyZ3pmQTNVei9wRGhJNW11d2FPN3NJVU55WisvVURIOGxuNSttYXpMWVIxM0NKM3ZWNW5oYjVWN2pvZUhCYWlxd289CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyOTU4MjYJZmlsZTpCcmV2aWVyXzIuMC4xNl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjFwZGk4V0lwTkVueHNXRWtYKzUxaVRwcUUwQjMwL3RmU3VVZm00K0ZTYnRvZUxOajRvRFZ0Zm1kREVtQzBvTWQ2UXlhYzlrQ2hDaHlZbzg5Rll6Z0N3PT0K",
+      "size": 5299557,
+      "sha256": "86733652acbcbf65ac9c3e740c11a2f58a50a3df9a8354cd4154ff4a5298ad25"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.16",
+    "sequence": 16,
+    "signed_at": "2026-12-03T11:03:46Z",
+    "expires_at": "2027-02-01T11:03:46Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
