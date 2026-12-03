@@ -1,0 +1,36 @@
+{
+  "version": "2.0.16",
+  "notes": "# Beta 1.0.16 · December 2026\n\n## New things you can do\n- Agents can open an email's attachment. An agent that may read your email can save one attachment of a message it has listed and read it: text, PDFs and images, up to 25 MB. Word, Excel and PowerPoint files, archives and web pages are refused for now. A download that takes longer than 90 seconds stops and says so.\n- Answer a computer-use step where you watch it: a step waiting for your OK now shows its card at the top of the run's live view, with the same Approve and Decline as in your inbox.\n\n## Things that read differently\n- The steps of a computer-use run read newest first. The five latest show; the earlier ones fold under a line that says how many there are and how many were auto-approved, failed or are uncertain.\n- A card that appears while Trust this run is on says why it still asks.\n\n## Things that behave better\n- Approve, Decline and Trust this run ignore a click for half a second after they appear or move, scrolling included, and tell you why, so a quick second click can't approve the next step or trust a run by accident. Ask first always works at once.\n- The Routines page and a routine's run history count its runs the same way.\n\n## Computer use\n- Trust this run now also lets a program typed by its full path go ahead, such as /usr/local/bin/pdftotext report.pdf out.txt. Moving or renaming files still asks.\n- Anything that looks like a payment asks, whether or not Trust this run is on: buttons such as Donate, Subscribe, Pay now and Transfer, a Send beside an amount, and Approve, Sign or Confirm on a row or box that names a payment. Trust this run never approves a booking, and changing a Mac account's password always asks. Everyday mail and file buttons, and buttons that close a box, don't ask just because a payment is mentioned nearby.\n- Terminal lines that can't be read plainly now ask: a command tucked inside another, a wildcard in place of a command's name, trap, coproc, a function being defined, and feeding a file to a shell or to Python or Node. A look-alike spelling of a command, or zsh's shorthand for its path, is treated as the command it really runs. Opening an app, a script or a shortcut file with open asks; opening a document in Preview or TextEdit, or a folder, does not.\n- The terminal that computer use works in can no longer read or change Brevier's and Claude's own working files, Claude Code's settings, or other browsers' profiles, and can't reach other Claude sessions on the Mac.\n- Because of that, inside a computer-use run: cloning a repository that contains a .claude folder fails, and switching or pulling a branch leaves the files in that folder as they were; npx can only run tools a project has already installed; on a Mac where ~/.config, ~/.cache or ~/.local doesn't exist yet, they can't be created. Do those steps once in your own Terminal.\n",
+  "pub_date": "2026-12-03T11:03:46Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.16/Brevier-Server_2.0.16_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqalk2WVZLeVF5VzRMdlZrMHlFQ3NaZEdBeGpXZzJ3aGVLY0VyRWNqNmZ3c0ZsRTFCcFcwSFd6amJqbUxOanJTZFZ1S3ExL2lPSE95RW1BQUZHb2Y4UXM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyOTU4MjYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpTSENRSTdFMFBDaHdoZ0RNblplZjVkN1RMVTRYTnBjSEdEMU5PSUtQWUo5cXlhTlRoSWdlcVpWYTgxOXZmRWNLK3MzRXZpTWF4SThHNTJTZ3RHSkdCdz09Cg==",
+      "size": 53473723,
+      "sha256": "69a3e03059b0f7b250ab2ec7e464d38c990020cd1f01809f132128ff9a58f63f"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.16/Brevier-Server_2.0.16_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqandocW54TzJUbDZGbUNzUjNDMWlja0lzampQRzcxZlp1eHpwSEJqaUVBT0c2Z1pVei82NWRmOVRnRmlOVWpJb2Ric2w0NWIrK0dzSkQzUjEzYTROQW89CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTYyOTU4MjYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnJMMFVhMFhNb0c3YkhQTFZabXN4clJ6cDg1WFJkVHpYZkc2YkpMeFdQVTJrWTRob09QRDN1MG0zNkh4MjI5VGI2S1hRMFBSUjhlNU9oUHBFTVNPQkF3PT0K",
+      "size": 54929945,
+      "sha256": "eed56ee4ef54ca5a4de969dc4df61da5fd628b6141c3bff8639b199ab3ecab9c"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.16",
+    "sequence": 16,
+    "signed_at": "2026-12-03T11:03:46Z",
+    "expires_at": "2027-02-01T11:03:46Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 9,
+    "min_macos": "13.0"
+  }
+}
