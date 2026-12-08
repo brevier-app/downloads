@@ -1,0 +1,36 @@
+{
+  "version": "2.0.17",
+  "notes": "# Beta 1.0.17 · December 2026\n\n## New things you can do\n- Let an agent edit files in your iCloud Drive: a new switch for each agent, Edit files in your iCloud Drive, off by default. Folders you share with other people stay closed to it.\n- Agents can read Word, Excel and PowerPoint email attachments, saved as their text. Nothing in them runs, and very large files are refused. Word files with macros and the older .doc, .xls and .ppt files are refused in a plain sentence.\n- Get deadlines from your school's Canvas calendar feed, for a Canvas where you can't make tokens: set its address once with canvas-feed set. Only assignments become deadlines, and you can mark a feed entry done.\n- A routine you can add learns how you write from your own sent mail and keeps a short guide your agents read before drafting anything that goes out in your name. It never sends anything, and what you say in the chat wins over the guide.\n- A new switch for each agent, Use Anki: with Anki open on the server Mac, the agent finds your due cards, reads them and records the answers you give, at most 500 a day, each written to a record.\n- Change your time zone in Settings › Agents. Brevier follows it everywhere: routines, reminders, Calendar, your agents' clocks and lecture filing.\n\n## Things that read differently\n- Notices about Brevier itself, such as failed routines, account pauses, alerts and transcription notes, gather in Inbox › Notices instead of your agents' chats. A notification about one opens Notices, on your phone too.\n- Canvas notification emails are filed by course in the email summary, with their links. Grades and due-date changes are raised like urgent mail.\n- Setting a password on a test login first says to keep only a made-up password there.\n\n## Things that behave better\n- Fixed: a calendar event's title could be used to run a command on your Mac. It no longer can, and hidden control characters are refused in anything sent to Calendar, Reminders or Notes.\n- Checking for updates and downloading one try again when the connection is cut before any reply, and say plainly when Brevier's update server couldn't be reached.\n- A chat's count of new messages stays right when older messages load above you.\n",
+  "pub_date": "2026-12-08T07:18:07Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.17/Brevier-Server_2.0.17_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqajdMT3lvd29rdUhSUkhlbzdZWVpYNEo5ZDlHNWtkeUdlUE1uOUE5b2dMODh5STBUTzVRaEhoNlhReHdGZENkVmU5T2V3RFoxVHlzMHU2S3hGYkpSd0k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3MTQyODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpyWWxrOWFjYjRSNWdJaG45UnRMMW0vOWZadkVEUjI3K1NWOUE4K2ZFazkxTlpXT29MOWU0WnFEVWVKQVhpc0lNVTdyOUwvcjk4aytLTmpVdDlFcU1Edz09Cg==",
+      "size": 53545992,
+      "sha256": "01847ac421239b7aad8641009d1fce397c02e4d94dcb4770b1776e30ebbb2361"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.17/Brevier-Server_2.0.17_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdUFwMS8zZ3hkMFhMZ2NZQVlEQ0thckZsbzhZS1FYM3ExK21laXYvKzVyZVZTa0tnTFJ6ZlVYbW40TFVpaG40MTgzVEd6WTR2aEVpKzJxZXBGUFRmZ3M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3MTQyODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjhrMnhhZlNVdXRYMFdJdWdzZitTVG55WFhRaXRoUUVBOWdJYTFsOFF0YytFWTZJNXlhOU9sU0ttUE5icmVhblY5WHFsY0lEaEZOTyt1dy9CVzlFU0RnPT0K",
+      "size": 54978012,
+      "sha256": "d9659f6b036a6931a51eec9c5b203245120e9fbc722ffdc123e38cf16d35b1b4"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.17",
+    "sequence": 17,
+    "signed_at": "2026-12-08T07:18:07Z",
+    "expires_at": "2027-02-06T07:18:07Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
