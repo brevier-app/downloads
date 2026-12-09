@@ -1,28 +1,28 @@
 {
-  "version": "2.0.18",
-  "notes": "# Beta 1.0.18 · December 2026\n\n## New things you can do\n- Read Japanese in your chats: install Japanese reading from Packages, then tap or click a Japanese word to see how it is read, what it means and, for a conjugated form, how it comes from its dictionary form. Common words come first. It downloads a Japanese-English dictionary once, about 12 MB, and shows the dictionary's credit under every answer.\n- Bring a Claude Code project in as an agent with agent import on the server Mac. It copies the project's instructions and files, and its memory notes when you name their folder, and leaves the project folder as it is. The new agent may use memory only until you turn on more for it in Settings › Agents.\n- Give an agent an area in Settings › Agents: one short line saying what it looks after. The other agents ask it before they act or give advice there. Before going back to an earlier release, empty every agent's Area: an earlier release can't start an agent that has one.\n- A routine missed while the Mac slept, Brevier was off or Claude was at its limit now runs once when it can, and a note in Inbox › Notices says it ran late. A routine set to run only at its time, such as an alarm, is skipped instead, and the note says so.\n\n## Things that behave better\n- Fixed: in Beta 1.0.17, a note line in a deadlines file you keep by hand, a key starting with an underscore, stopped every deadline from showing. Such lines are read past again.\n- A safety fix: agents can no longer get at Brevier's own records while they are being saved. The health checks, lecture filing and the nightly transcription no longer follow a link, or run a file, that an agent could plant. A recording that is a link is skipped, and the nightly transcription tells you what it left out.\n- When lecture transcription can't read its own records, it tells you instead of stopping without a word.\n- Filling in a test login works only in your own Chrome profile, and when it can't fill, it says what to do, such as pressing Reset all at the top of chrome://flags and relaunching Chrome. It is still for test logins only, with a made-up password.\n",
-  "pub_date": "2026-12-09T04:43:25Z",
+  "version": "2.0.19",
+  "notes": "# Beta 1.0.19 · December 2026\n\n## Things that read differently\n- In Plan › Tasks, a routine's run history says when a run was late: when it was due and, when it missed more than one time, how many runs it missed.\n\n## Things that behave better\n- A safety fix: Brevier's own background Python no longer loads code an agent could plant in the data folder, and agents can no longer plant there the modules Python picks up most often.\n- A safety fix: a routine that reads outside mail or web pages can no longer plant notes in your shared notes, or read other files through a link it planted there.\n- The email routines' and the daily reading's records move to folders of their own. They are copied there once and the old copies are kept; a one-line notice says which old copies you can remove. These routines no longer see your notes.\n- The nightly memory tidy-up runs once for each agent and once for the shared notes, each run kept to its own notes. If an agent's notes folder holds a link, the tidy-up skips that agent and says so.\n- A note that is a link is left out of memory search, and one notice says to replace it with a copy of the file it leads to.\n- Filling in a test login no longer refuses because of a window parked off screen. It is still for test logins only.\n- The permissions check no longer flags the empty folder Claude Code makes in your data folder.\n",
+  "pub_date": "2026-12-09T10:32:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaUJWRGtoL2szT2tEcE9hTVkvTi92bm5PWTJCKzhGSEIxZTVCZUhlOU9TRVFsYjFSM0pQOTgvUmIyMlN3ZTk1M1hDSTN0Sk1pYXE2RkF6N2FKWG1vQU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpwd0lTOTRSdVdpR2NmanlZajlVWEViVVNrMzNPcXNNZWVBVUxZY1FmT3ViNjY2R0hBQlo5cG0wTWM1aTh4MCs3UW1rWGpMZXJaYm1ZMlIxK1RDNXRDQT09Cg==",
-      "size": 53609083,
-      "sha256": "396ef4155b225a8d026fc98a39eb0ff9ca0079625c372b6cf4ecf37c846ab016"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.19/Brevier-Server_2.0.19_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqazB5Q25tSHN0cURDMHBPT2g4c1lmU2xHZlU4OVRzRDNtVUYrditTUSt1R283MnB3QWpnYzhmdlBreCtvMTNDM1hjNldBYS9LbUlMUFpiUTIvc1FNZ1k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4MTIzNjQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTlfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpKTGZNaUNUd0lpV3h1dllMRWwyRDRNY0JIL2h1dzJuYnozQytpV2psQVVxdUtodElack9SZXhJaTJlZ1hPQWx1dEFPemlMNTl1RHdWcCtPcmRXYnNCUT09Cg==",
+      "size": 53622783,
+      "sha256": "eedaf0bf1a1f85f31bf31ae9b51d0530145d7ad874469f15461d6ffc0e3b6eef"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ2RZVzdkNUVZWGEzWDJhdFBpNm9xZTMweERCV0NseUFFeGxBT1VHVU1yNzZkNEVLaDI0aFdwZU9yZElvTW9lVnN3dnVITm83SmNsU2pReUJTcHZyUUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjdXazQ4cjY2NVF2alU3akdqR2MrQVpWLzg4dHROc3ZoOEtGL2lqZ0x2LzdJa2hIOGxTZ0xnTk1kcW5Yd1ZYQ3p0MktJSEp5R0doeUR0a1hBQ1Y4SEFnPT0K",
-      "size": 55045185,
-      "sha256": "db8b83448863eb0989862c8b8380ab57be50660e78068598f4f4526d41e3a362"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.19/Brevier-Server_2.0.19_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdjRWKzgzNjJGNnFHMVFYdnNSQTJRQ3V5ZHJhdVVaRC8yaHlYWEVhanRrWWFxYUxOZzFhUmtOSXhxbGVrNVJDNW5FMWpldDNIRXo1OGhQKy81L0N1ZzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4MTIzNjQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTlfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmFYZVliU0VUaWF5d1IrNXlqUERmTTdSbmRkeStaaWc5M2Zqa3RqK3RoUzdtNVU2VnlQcTRSNEltWDBDb2lZWlpjLzVCdjZuYThzenpLWmV5UlByK0FnPT0K",
+      "size": 55042144,
+      "sha256": "4d71cfd6920a995e70d4147de8ab86a344b2d1b3fbae6db7872b8a6ffe6848fb"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "server",
-    "name": "Beta 1.0.18",
-    "sequence": 13,
-    "signed_at": "2026-12-09T04:50:30Z",
-    "expires_at": "2027-02-07T04:50:30Z",
+    "name": "Beta 1.0.19",
+    "sequence": 14,
+    "signed_at": "2026-12-09T10:42:39Z",
+    "expires_at": "2027-02-07T10:42:39Z",
     "update_from": {
       "kind": "any"
     },
