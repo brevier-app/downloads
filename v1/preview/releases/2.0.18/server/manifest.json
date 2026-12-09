@@ -1,0 +1,36 @@
+{
+  "version": "2.0.18",
+  "notes": "# Beta 1.0.18 · December 2026\n\n## New things you can do\n- Read Japanese in your chats: install Japanese reading from Packages, then tap or click a Japanese word to see how it is read, what it means and, for a conjugated form, how it comes from its dictionary form. Common words come first. It downloads a Japanese-English dictionary once, about 12 MB, and shows the dictionary's credit under every answer.\n- Bring a Claude Code project in as an agent with agent import on the server Mac. It copies the project's instructions and files, and its memory notes when you name their folder, and leaves the project folder as it is. The new agent may use memory only until you turn on more for it in Settings › Agents.\n- Give an agent an area in Settings › Agents: one short line saying what it looks after. The other agents ask it before they act or give advice there. Before going back to an earlier release, empty every agent's Area: an earlier release can't start an agent that has one.\n- A routine missed while the Mac slept, Brevier was off or Claude was at its limit now runs once when it can, and a note in Inbox › Notices says it ran late. A routine set to run only at its time, such as an alarm, is skipped instead, and the note says so.\n\n## Things that behave better\n- Fixed: in Beta 1.0.17, a note line in a deadlines file you keep by hand, a key starting with an underscore, stopped every deadline from showing. Such lines are read past again.\n- A safety fix: agents can no longer get at Brevier's own records while they are being saved. The health checks, lecture filing and the nightly transcription no longer follow a link, or run a file, that an agent could plant. A recording that is a link is skipped, and the nightly transcription tells you what it left out.\n- When lecture transcription can't read its own records, it tells you instead of stopping without a word.\n- Filling in a test login works only in your own Chrome profile, and when it can't fill, it says what to do, such as pressing Reset all at the top of chrome://flags and relaunching Chrome. It is still for test logins only, with a made-up password.\n",
+  "pub_date": "2026-12-09T04:43:25Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaUJWRGtoL2szT2tEcE9hTVkvTi92bm5PWTJCKzhGSEIxZTVCZUhlOU9TRVFsYjFSM0pQOTgvUmIyMlN3ZTk1M1hDSTN0Sk1pYXE2RkF6N2FKWG1vQU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpwd0lTOTRSdVdpR2NmanlZajlVWEViVVNrMzNPcXNNZWVBVUxZY1FmT3ViNjY2R0hBQlo5cG0wTWM1aTh4MCs3UW1rWGpMZXJaYm1ZMlIxK1RDNXRDQT09Cg==",
+      "size": 53609083,
+      "sha256": "396ef4155b225a8d026fc98a39eb0ff9ca0079625c372b6cf4ecf37c846ab016"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ2RZVzdkNUVZWGEzWDJhdFBpNm9xZTMweERCV0NseUFFeGxBT1VHVU1yNzZkNEVLaDI0aFdwZU9yZElvTW9lVnN3dnVITm83SmNsU2pReUJTcHZyUUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjdXazQ4cjY2NVF2alU3akdqR2MrQVpWLzg4dHROc3ZoOEtGL2lqZ0x2LzdJa2hIOGxTZ0xnTk1kcW5Yd1ZYQ3p0MktJSEp5R0doeUR0a1hBQ1Y4SEFnPT0K",
+      "size": 55045185,
+      "sha256": "db8b83448863eb0989862c8b8380ab57be50660e78068598f4f4526d41e3a362"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.18",
+    "sequence": 18,
+    "signed_at": "2026-12-09T04:43:25Z",
+    "expires_at": "2027-02-07T04:43:25Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
