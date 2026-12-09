@@ -1,28 +1,28 @@
 {
-  "version": "2.0.17",
-  "notes": "# Beta 1.0.17 · December 2026\n\n## New things you can do\n- Let an agent edit files in your iCloud Drive: a new switch for each agent, Edit files in your iCloud Drive, off by default. Folders you share with other people stay closed to it.\n- Agents can read Word, Excel and PowerPoint email attachments, saved as their text. Nothing in them runs, and very large files are refused. Word files with macros and the older .doc, .xls and .ppt files are refused in a plain sentence.\n- Get deadlines from your school's Canvas calendar feed, for a Canvas where you can't make tokens: set its address once with canvas-feed set. Only assignments become deadlines, and you can mark a feed entry done.\n- A routine you can add learns how you write from your own sent mail and keeps a short guide your agents read before drafting anything that goes out in your name. It never sends anything, and what you say in the chat wins over the guide.\n- A new switch for each agent, Use Anki: with Anki open on the server Mac, the agent finds your due cards, reads them and records the answers you give, at most 500 a day, each written to a record.\n- Change your time zone in Settings › Agents. Brevier follows it everywhere: routines, reminders, Calendar, your agents' clocks and lecture filing.\n\n## Things that read differently\n- Notices about Brevier itself, such as failed routines, account pauses, alerts and transcription notes, gather in Inbox › Notices instead of your agents' chats. A notification about one opens Notices, on your phone too.\n- Canvas notification emails are filed by course in the email summary, with their links. Grades and due-date changes are raised like urgent mail.\n- Setting a password on a test login first says to keep only a made-up password there.\n\n## Things that behave better\n- Fixed: a calendar event's title could be used to run a command on your Mac. It no longer can, and hidden control characters are refused in anything sent to Calendar, Reminders or Notes.\n- Checking for updates and downloading one try again when the connection is cut before any reply, and say plainly when Brevier's update server couldn't be reached.\n- A chat's count of new messages stays right when older messages load above you.\n",
-  "pub_date": "2026-12-08T07:18:07Z",
+  "version": "2.0.18",
+  "notes": "# Beta 1.0.18 · December 2026\n\n## New things you can do\n- Read Japanese in your chats: install Japanese reading from Packages, then tap or click a Japanese word to see how it is read, what it means and, for a conjugated form, how it comes from its dictionary form. Common words come first. It downloads a Japanese-English dictionary once, about 12 MB, and shows the dictionary's credit under every answer.\n- Bring a Claude Code project in as an agent with agent import on the server Mac. It copies the project's instructions and files, and its memory notes when you name their folder, and leaves the project folder as it is. The new agent may use memory only until you turn on more for it in Settings › Agents.\n- Give an agent an area in Settings › Agents: one short line saying what it looks after. The other agents ask it before they act or give advice there. Before going back to an earlier release, empty every agent's Area: an earlier release can't start an agent that has one.\n- A routine missed while the Mac slept, Brevier was off or Claude was at its limit now runs once when it can, and a note in Inbox › Notices says it ran late. A routine set to run only at its time, such as an alarm, is skipped instead, and the note says so.\n\n## Things that behave better\n- Fixed: in Beta 1.0.17, a note line in a deadlines file you keep by hand, a key starting with an underscore, stopped every deadline from showing. Such lines are read past again.\n- A safety fix: agents can no longer get at Brevier's own records while they are being saved. The health checks, lecture filing and the nightly transcription no longer follow a link, or run a file, that an agent could plant. A recording that is a link is skipped, and the nightly transcription tells you what it left out.\n- When lecture transcription can't read its own records, it tells you instead of stopping without a word.\n- Filling in a test login works only in your own Chrome profile, and when it can't fill, it says what to do, such as pressing Reset all at the top of chrome://flags and relaunching Chrome. It is still for test logins only, with a made-up password.\n",
+  "pub_date": "2026-12-09T04:43:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.17/Brevier-Server_2.0.17_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqajdMT3lvd29rdUhSUkhlbzdZWVpYNEo5ZDlHNWtkeUdlUE1uOUE5b2dMODh5STBUTzVRaEhoNlhReHdGZENkVmU5T2V3RFoxVHlzMHU2S3hGYkpSd0k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3MTQyODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpyWWxrOWFjYjRSNWdJaG45UnRMMW0vOWZadkVEUjI3K1NWOUE4K2ZFazkxTlpXT29MOWU0WnFEVWVKQVhpc0lNVTdyOUwvcjk4aytLTmpVdDlFcU1Edz09Cg==",
-      "size": 53545992,
-      "sha256": "01847ac421239b7aad8641009d1fce397c02e4d94dcb4770b1776e30ebbb2361"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaUJWRGtoL2szT2tEcE9hTVkvTi92bm5PWTJCKzhGSEIxZTVCZUhlOU9TRVFsYjFSM0pQOTgvUmIyMlN3ZTk1M1hDSTN0Sk1pYXE2RkF6N2FKWG1vQU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpwd0lTOTRSdVdpR2NmanlZajlVWEViVVNrMzNPcXNNZWVBVUxZY1FmT3ViNjY2R0hBQlo5cG0wTWM1aTh4MCs3UW1rWGpMZXJaYm1ZMlIxK1RDNXRDQT09Cg==",
+      "size": 53609083,
+      "sha256": "396ef4155b225a8d026fc98a39eb0ff9ca0079625c372b6cf4ecf37c846ab016"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.17/Brevier-Server_2.0.17_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdUFwMS8zZ3hkMFhMZ2NZQVlEQ0thckZsbzhZS1FYM3ExK21laXYvKzVyZVZTa0tnTFJ6ZlVYbW40TFVpaG40MTgzVEd6WTR2aEVpKzJxZXBGUFRmZ3M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3MTQyODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMTdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjhrMnhhZlNVdXRYMFdJdWdzZitTVG55WFhRaXRoUUVBOWdJYTFsOFF0YytFWTZJNXlhOU9sU0ttUE5icmVhblY5WHFsY0lEaEZOTyt1dy9CVzlFU0RnPT0K",
-      "size": 54978012,
-      "sha256": "d9659f6b036a6931a51eec9c5b203245120e9fbc722ffdc123e38cf16d35b1b4"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier-Server_2.0.18_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ2RZVzdkNUVZWGEzWDJhdFBpNm9xZTMweERCV0NseUFFeGxBT1VHVU1yNzZkNEVLaDI0aFdwZU9yZElvTW9lVnN3dnVITm83SmNsU2pReUJTcHZyUUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMThfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CjdXazQ4cjY2NVF2alU3akdqR2MrQVpWLzg4dHROc3ZoOEtGL2lqZ0x2LzdJa2hIOGxTZ0xnTk1kcW5Yd1ZYQ3p0MktJSEp5R0doeUR0a1hBQ1Y4SEFnPT0K",
+      "size": 55045185,
+      "sha256": "db8b83448863eb0989862c8b8380ab57be50660e78068598f4f4526d41e3a362"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.17",
-    "sequence": 17,
-    "signed_at": "2026-12-08T07:18:07Z",
-    "expires_at": "2027-02-06T07:18:07Z",
+    "name": "Beta 1.0.18",
+    "sequence": 18,
+    "signed_at": "2026-12-09T04:43:25Z",
+    "expires_at": "2027-02-07T04:43:25Z",
     "update_from": {
       "kind": "any"
     },
