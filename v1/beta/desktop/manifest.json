@@ -1,22 +1,22 @@
 {
-  "version": "2.0.17",
-  "notes": "# Beta 1.0.17 · December 2026\n\n## New things you can do\n- Let an agent edit files in your iCloud Drive: a new switch for each agent, Edit files in your iCloud Drive, off by default. Folders you share with other people stay closed to it.\n- Agents can read Word, Excel and PowerPoint email attachments, saved as their text. Nothing in them runs, and very large files are refused. Word files with macros and the older .doc, .xls and .ppt files are refused in a plain sentence.\n- Get deadlines from your school's Canvas calendar feed, for a Canvas where you can't make tokens: set its address once with canvas-feed set. Only assignments become deadlines, and you can mark a feed entry done.\n- A routine you can add learns how you write from your own sent mail and keeps a short guide your agents read before drafting anything that goes out in your name. It never sends anything, and what you say in the chat wins over the guide.\n- A new switch for each agent, Use Anki: with Anki open on the server Mac, the agent finds your due cards, reads them and records the answers you give, at most 500 a day, each written to a record.\n- Change your time zone in Settings › Agents. Brevier follows it everywhere: routines, reminders, Calendar, your agents' clocks and lecture filing.\n\n## Things that read differently\n- Notices about Brevier itself, such as failed routines, account pauses, alerts and transcription notes, gather in Inbox › Notices instead of your agents' chats. A notification about one opens Notices, on your phone too.\n- Canvas notification emails are filed by course in the email summary, with their links. Grades and due-date changes are raised like urgent mail.\n- Setting a password on a test login first says to keep only a made-up password there.\n\n## Things that behave better\n- Fixed: a calendar event's title could be used to run a command on your Mac. It no longer can, and hidden control characters are refused in anything sent to Calendar, Reminders or Notes.\n- Checking for updates and downloading one try again when the connection is cut before any reply, and say plainly when Brevier's update server couldn't be reached.\n- A chat's count of new messages stays right when older messages load above you.\n",
-  "pub_date": "2026-12-08T07:18:07Z",
+  "version": "2.0.18",
+  "notes": "# Beta 1.0.18 · December 2026\n\n## New things you can do\n- Read Japanese in your chats: install Japanese reading from Packages, then tap or click a Japanese word to see how it is read, what it means and, for a conjugated form, how it comes from its dictionary form. Common words come first. It downloads a Japanese-English dictionary once, about 12 MB, and shows the dictionary's credit under every answer.\n- Bring a Claude Code project in as an agent with agent import on the server Mac. It copies the project's instructions and files, and its memory notes when you name their folder, and leaves the project folder as it is. The new agent may use memory only until you turn on more for it in Settings › Agents.\n- Give an agent an area in Settings › Agents: one short line saying what it looks after. The other agents ask it before they act or give advice there. Before going back to an earlier release, empty every agent's Area: an earlier release can't start an agent that has one.\n- A routine missed while the Mac slept, Brevier was off or Claude was at its limit now runs once when it can, and a note in Inbox › Notices says it ran late. A routine set to run only at its time, such as an alarm, is skipped instead, and the note says so.\n\n## Things that behave better\n- Fixed: in Beta 1.0.17, a note line in a deadlines file you keep by hand, a key starting with an underscore, stopped every deadline from showing. Such lines are read past again.\n- A safety fix: agents can no longer get at Brevier's own records while they are being saved. The health checks, lecture filing and the nightly transcription no longer follow a link, or run a file, that an agent could plant. A recording that is a link is skipped, and the nightly transcription tells you what it left out.\n- When lecture transcription can't read its own records, it tells you instead of stopping without a word.\n- Filling in a test login works only in your own Chrome profile, and when it can't fill, it says what to do, such as pressing Reset all at the top of chrome://flags and relaunching Chrome. It is still for test logins only, with a made-up password.\n",
+  "pub_date": "2026-12-09T04:43:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.17/Brevier_2.0.17_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdFZIY0FuaXNNZG1aMmpGdVRybWZaa2pWREUvZklQRG8vWmJGcFFlbFAwNGpiU3VxWHo3MVJVVDhHM0k2NWJrMmRsNkRCSXE2SlVSODlmQ1VPc244UXc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3MTQyODcJZmlsZTpCcmV2aWVyXzIuMC4xN19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CnRxQUZKcGhJS0lmR2ZMS1lCaHRmZEVFRWtJRnVYOXZKbmFvOEJkMDdRRWxlVU9SR1RYdFRGcmhRY0QyU3h1c05GVllVcmV1NDVWTTF3ZEhFY3dRREJ3PT0K",
-      "size": 5309088,
-      "sha256": "167bc9152f0308ef16fcee25fb72b90be1d44676b194914e7483f9b65f869c3a"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.18/Brevier_2.0.18_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbWlVVVdSVGxGK0crbitBbzYxdDArS051QnFwK1R3TC8rYXpUbE5ZQWZmOHJwY3AwdWVxTGEvM3FCVHBFenBLZTY2OVZKcTFLN280allJb0oyY3NRQXM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY3OTE0MDUJZmlsZTpCcmV2aWVyXzIuMC4xOF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjZKY0psRHJxWDJnVFNnNzhuYUFCYS8wSGZTOGxxeU9TY3RLZDNjYVlnV0VDNUFPYkFMMm53ZDRuTkxsUVIvR202MDUxN0ovcnpNSmRONTNWMW1KZERnPT0K",
+      "size": 5320403,
+      "sha256": "09eaefd19cf336c15e5e4e0973c7c4869370c14f0ce1cc41534b920b26d5ef00"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "desktop",
-    "name": "Beta 1.0.17",
-    "sequence": 12,
-    "signed_at": "2026-12-08T16:11:21Z",
-    "expires_at": "2027-02-06T16:11:21Z",
+    "name": "Beta 1.0.18",
+    "sequence": 13,
+    "signed_at": "2026-12-09T04:50:30Z",
+    "expires_at": "2027-02-07T04:50:30Z",
     "update_from": {
       "kind": "any"
     },
