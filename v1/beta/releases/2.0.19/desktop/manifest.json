@@ -1,0 +1,28 @@
+{
+  "version": "2.0.19",
+  "notes": "# Beta 1.0.19 · December 2026\n\n## Things that read differently\n- In Plan › Tasks, a routine's run history says when a run was late: when it was due and, when it missed more than one time, how many runs it missed.\n\n## Things that behave better\n- A safety fix: Brevier's own background Python no longer loads code an agent could plant in the data folder, and agents can no longer plant there the modules Python picks up most often.\n- A safety fix: a routine that reads outside mail or web pages can no longer plant notes in your shared notes, or read other files through a link it planted there.\n- The email routines' and the daily reading's records move to folders of their own. They are copied there once and the old copies are kept; a one-line notice says which old copies you can remove. These routines no longer see your notes.\n- The nightly memory tidy-up runs once for each agent and once for the shared notes, each run kept to its own notes. If an agent's notes folder holds a link, the tidy-up skips that agent and says so.\n- A note that is a link is left out of memory search, and one notice says to replace it with a copy of the file it leads to.\n- Filling in a test login no longer refuses because of a window parked off screen. It is still for test logins only.\n- The permissions check no longer flags the empty folder Claude Code makes in your data folder.\n",
+  "pub_date": "2026-12-09T10:32:44Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.19/Brevier_2.0.19_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ2orTlgzaXdPL0lZaHFjYUlHSFRPajBoRjVIM2ZaU1RCNWpQcmlOcnFmNDlUZjU0MlUrNHBZU3M2enQ2N2RMN2NqVjNqcXRsL3N1eVZtRUxhRVBFd2c9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4MTIzNjQJZmlsZTpCcmV2aWVyXzIuMC4xOV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjVaby9Oa2ErUVU0RGJTSHJxcVpEQ1lrMzdSbWlBaVR5UlA2M1Nia1V5YzA1R0VQMVB3dHpKNGpWN2RjZ2x2K1dIcitGbDNhN1gzR0tpTi8wRnd3eUR3PT0K",
+      "size": 5320412,
+      "sha256": "aea92fbaa7758237df8cad63749d22b28b11761769a44a1714c4cdd30a3b8a7e"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "desktop",
+    "name": "Beta 1.0.19",
+    "sequence": 14,
+    "signed_at": "2026-12-09T10:42:39Z",
+    "expires_at": "2027-02-07T10:42:39Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
