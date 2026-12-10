@@ -1,22 +1,22 @@
 {
-  "version": "2.0.21",
-  "notes": "# Beta 1.0.21 · December 2026\n\n## New things you can do\n- The permissions check now shows which of an agent's switches are held off because their package isn't installed, and why.\n\n## Things that read differently\n- Japanese lookups of katakana words give the everyday word, as the same word in hiragana does: キク is 聞く, トル is 取る, カウ is 買う.\n- When the app can't reach your server, screen readers read the notice out once, and its two sentences wrap onto short lines instead of running as one long line.\n- After you remove a package, a new chat no longer offers to turn on its switch, such as Use Anki.\n\n## Things that behave better\n- The nightly memory tidy-up works again for each agent's own notes.\n- A safety fix: the morning reading routine, which reads the open web, uses a key of its own that can only share its PDF, instead of the server's full key.\n- A safety fix: routines can no longer read the files shared into chats.\n- A safety fix: routines and agents can no longer read Claude's shared temporary folder, and anything a routine leaves running is ended when it finishes.\n- If the server's record of installed packages goes missing while it runs, agents are no longer offered every package's switches.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: typing a saved password or passcode is refused when a floating window or an oversized pointer covers the browser, or when no display is awake or the screen is locked.\n",
-  "pub_date": "2026-12-10T10:06:59Z",
+  "version": "2.0.22",
+  "notes": "# Beta 1.0.22 · December 2026\n\n## New things you can do\n- The permissions check reads each agent's closing rules the way Claude does, so a file a wider rule closes, such as package.json, is no longer reported as writable, and a rule Claude would not apply no longer counts as closing anything.\n\n## Things that behave better\n- A safety fix: agents can no longer read the copies the server keeps of files shared into chats, another agent's included. Sharing a file into a chat works as before.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: when an agent uses this Mac, its terminal is kept to that agent's own folder. It can't read or change other agents' folders, and it can't read the stored chats, any agent's notes, or Claude's saved chat transcripts.\n- An agent that isn't allowed to read and write its own notes and memory can't reach its notes folder from that terminal either.\n",
+  "pub_date": "2026-12-10T12:03:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.21/Brevier_2.0.21_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjlJenVpWXQ4c1Z5bTlWMGJhblJjN0dmSkJUbERlYWZYcDVWZ2piOXZEY3pNVnlqMGlDZVBERUpXRXVaSGR6SWpIbHNqZ29zZDI3L0duKzQyZHNwZ2c9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4OTcyMTkJZmlsZTpCcmV2aWVyXzIuMC4yMV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjZtdTc3NmpDZEtndmhNNlc0dk5Cd1hadyszVWQ3UmRIWVFIcVd1bWczVDcwbnloRE9sT3JDZmIyY3QrSi9MeHFGQ2VvSXhaUS90c2RidUk4OW9ndUJnPT0K",
-      "size": 5335144,
-      "sha256": "af4400bf8eb9b4832b4b4127c75712615f9961e739149adc30bc4b149bed1a96"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.22/Brevier_2.0.22_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbmhacXYxcUNiaU94b0Eyem1YS2pSeUF5ZVN6M2k2OW5nbDRzYjl6L0YwKzV0NEhpTVVqMlQ3bVdkaEh0dVFNcnFjS2F2SUVxL0llU0xSMVpuRWFnUWc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MDQyMDgJZmlsZTpCcmV2aWVyXzIuMC4yMl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CndiclVvQVJuN0gwZHhmcGlNMVZCTDZrRGxzNk1XRWE0Qjhza3VHVTVMbHlxRXd5Y1ZoVDViN21zWGNveTk5TFlKWEgyNFBWWjhHRWdQNzArcFA5bEF3PT0K",
+      "size": 5335672,
+      "sha256": "34e19ef32eb75e58ee9fe866c13da7c00e3d8543aa2a13245bc00004e8aebc5c"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "desktop",
-    "name": "Beta 1.0.21",
-    "sequence": 16,
-    "signed_at": "2026-12-10T10:13:07Z",
-    "expires_at": "2027-02-08T10:13:07Z",
+    "name": "Beta 1.0.22",
+    "sequence": 17,
+    "signed_at": "2026-12-10T12:09:14Z",
+    "expires_at": "2027-02-08T12:09:14Z",
     "update_from": {
       "kind": "any"
     },
