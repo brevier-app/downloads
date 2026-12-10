@@ -1,0 +1,36 @@
+{
+  "version": "2.0.23",
+  "notes": "# Beta 1.0.23 · December 2026\n\n## Things that behave better\n- A safety fix: after you move Brevier's data to a new folder, agents, routines and the nightly memory tidy-up can no longer read the copies the move left in the old folder. The code there stays readable as before.\n- Downloading Claude no longer gives up partway through when the disk is slow or busy.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: when you turn off an agent's \"Read your email\", \"Read and write its own notes and memory\" or \"Use this Mac\" while it is using this Mac, its run stops at once, and everything it started in its terminal ends with it.\n- A safety fix: an agent's terminal can no longer start a separate terminal session, or reach your own tmux or screen sessions.\n- A safety fix: an agent that isn't allowed to read your email can no longer read the email routines' records from its terminal.\n- tmux and screen now always ask you first.\n",
+  "pub_date": "2026-12-10T20:21:01Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.23/Brevier-Server_2.0.23_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaVB5c1dlMHZtaXZFTU01UmRoTURJaDNEWUN5Y3J1Rmt2NjFMcStyQjYxVHdLOGtSYkpsek92b1doVUlYRWttQjdEM1RNL2VnYU1rWFQvTkZ6eFlTQWM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MzQwNjEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjNfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negp2cjYvYWc2TGNaeUJnVDQ5UEZhT3Q5dFZXM3ZpaVNYRGMzbnY0UkpucjVXakJWMk1NSG9lL3Fxc25kNGtDQ3dtWU5YR21HcHdUTzRNQ2VzdlVGeXlDZz09Cg==",
+      "size": 53854382,
+      "sha256": "fdfd748c2aeb79ce2acee1d9132c7dc9bf14e98692949607963dd8531942ee7e"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.23/Brevier-Server_2.0.23_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqamp1VFdHamhxc1RWbFNEN0xhN1I4d0dOTjhGYnU0enJRYkFjblVUVCs2VXQ2TGliUGJFTEdMYnJBYytxa2VXd293YTljeG9nVHF3NFh6OG10ZW8vd009CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MzQwNjEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjNfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6ClUxUU5WcWRaM3JVMzVqZ0FsZFlSdFlmVFpNMk4xMnpWN3I5SkxGdUlwdXhiRE9iSXhqSVBFdXM5ZlVxV2EvbHJTYlAxTGtLNk5CbzBFVVhVSXgxa0RBPT0K",
+      "size": 55293546,
+      "sha256": "4705cbf314aa0854774bcb1d9fe996ca0f7ec3eebe2d1c8d41631970505f3468"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.23",
+    "sequence": 23,
+    "signed_at": "2026-12-10T20:21:01Z",
+    "expires_at": "2027-02-08T20:21:01Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
