@@ -1,0 +1,36 @@
+{
+  "version": "2.0.22",
+  "notes": "# Beta 1.0.22 · December 2026\n\n## New things you can do\n- The permissions check reads each agent's closing rules the way Claude does, so a file a wider rule closes, such as package.json, is no longer reported as writable, and a rule Claude would not apply no longer counts as closing anything.\n\n## Things that behave better\n- A safety fix: agents can no longer read the copies the server keeps of files shared into chats, another agent's included. Sharing a file into a chat works as before.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: when an agent uses this Mac, its terminal is kept to that agent's own folder. It can't read or change other agents' folders, and it can't read the stored chats, any agent's notes, or Claude's saved chat transcripts.\n- An agent that isn't allowed to read and write its own notes and memory can't reach its notes folder from that terminal either.\n",
+  "pub_date": "2026-12-10T12:03:28Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.22/Brevier-Server_2.0.22_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcENkTXFyb3BzQUNPQjA1STFpZVUyVytFVStqbmtIKzJpUFlzTW44Nkh4Q2NSdVdvSXQ4TEhKV3NWOVRkZXdheHNuci9WRzZtYlJlSzgvY2UzWHRad2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MDQyMDgJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjJfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpkMDVrT0l6bEhBZkIzQlBmdG0vL3ZQbTFBVUFLVzZ6ZzF6WnBXeWZXSFRxa3dPaG1OcXhoNTg0QXFrSi9lOWZoNTBKNGcrSlVpOHVjWGtJQksya2pCZz09Cg==",
+      "size": 53837228,
+      "sha256": "bc90218250873abe3791285b32251d80cd50c328af5ce97d6d210420191d46d3"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.22/Brevier-Server_2.0.22_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjNsTGttVHdKTXlVZUdMLytONmpveHRsZW1LcCs5MnZzNUxRUGNtRENzL0NXVlhsYnIvS01hQmtLaXBXUUJyM0VmSHBoTHlkK0pPRDliMm1sLyt4Z2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MDQyMDgJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjJfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnFwQURsNlA1YzdCclJHY05MOHl1aVJ2QnJNbzRYbDA4UHdmNXpYaDVZT04rYjFyamdVL1V5Mk1CZXNTbm1keitXNndqOW5BT0t3RHZxVmJNbkJCQkNnPT0K",
+      "size": 55249447,
+      "sha256": "c6193828bbd21c582240474c0531094167b7637e7effb1032f60018ac11d819b"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "server",
+    "name": "Beta 1.0.22",
+    "sequence": 17,
+    "signed_at": "2026-12-10T12:09:14Z",
+    "expires_at": "2027-02-08T12:09:14Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
