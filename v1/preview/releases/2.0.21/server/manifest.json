@@ -1,0 +1,36 @@
+{
+  "version": "2.0.21",
+  "notes": "# Beta 1.0.21 · December 2026\n\n## New things you can do\n- The permissions check now shows which of an agent's switches are held off because their package isn't installed, and why.\n\n## Things that read differently\n- Japanese lookups of katakana words give the everyday word, as the same word in hiragana does: キク is 聞く, トル is 取る, カウ is 買う.\n- When the app can't reach your server, screen readers read the notice out once, and its two sentences wrap onto short lines instead of running as one long line.\n- After you remove a package, a new chat no longer offers to turn on its switch, such as Use Anki.\n\n## Things that behave better\n- The nightly memory tidy-up works again for each agent's own notes.\n- A safety fix: the morning reading routine, which reads the open web, uses a key of its own that can only share its PDF, instead of the server's full key.\n- A safety fix: routines can no longer read the files shared into chats.\n- A safety fix: routines and agents can no longer read Claude's shared temporary folder, and anything a routine leaves running is ended when it finishes.\n- If the server's record of installed packages goes missing while it runs, agents are no longer offered every package's switches.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: typing a saved password or passcode is refused when a floating window or an oversized pointer covers the browser, or when no display is awake or the screen is locked.\n",
+  "pub_date": "2026-12-10T10:06:59Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.21/Brevier-Server_2.0.21_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb2NqSkVvUXdDSnkrRUlYUDhOVXAybE1Wdm1ma0I1WWxENGNiZFROSkVSY1kvazkzWWhKNktKemZnTlRDMDU5bjZTbEYyWHRidTg2SkpUd2FaTUdSd1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4OTcyMTkJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjFfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5nego2UElGaTVpbG5taDlEeWJwYnVVRVQ1OHkydnc2bm9HazJEbDgvSkJNOHREVHU5WW14QUFXUmNRdTF3L2gwM3l2Z29QcXpaZ1dldlFPNW93dXRZWndEdz09Cg==",
+      "size": 53819287,
+      "sha256": "e8d9d05df8cefa4ed9fdfab4e58d8b4196dddb6bf245f2990dd427c1943fc1a6"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.21/Brevier-Server_2.0.21_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqc2NsZ0ZEaHJhenVrdTAyUkZGZkhPK3RQU1dqVUNRMERmRDRGZUN0b2puSzdsVjZtRnphVVVGUzN1Zjg2emZldzZvSzVXMWJwdy9IQlZ6NXYrSUVpUTg9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY4OTcyMTkJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjFfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cng3S2pYNUxxcWtibnNYcVlIKzNHbVJwZXU0NFc1ME5OK29yZHVhL2w3ODBnNkxSUHpRTyt5RklLOENHU3ZMNEsrVEVZMWRwYkZIcTNsdml3SlkwWkRnPT0K",
+      "size": 55244872,
+      "sha256": "460190322b3bcd3473599fe9dd058025e4623040c49d4e9d13cb6cf31d54facc"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.21",
+    "sequence": 21,
+    "signed_at": "2026-12-10T10:06:59Z",
+    "expires_at": "2027-02-08T10:06:59Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
