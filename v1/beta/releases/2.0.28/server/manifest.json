@@ -1,0 +1,36 @@
+{
+  "version": "2.0.28",
+  "notes": "# Beta 1.0.28 · December 2026\n\n## Things that behave better\n- The first message after a quiet spell gets the full notes lookup too. Before, an agent that had been idle for half an hour matched that first message against its notes by exact words only.\n",
+  "pub_date": "2026-12-11T18:49:35Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier-Server_2.0.28_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcmppYTJYV0o4eE1FekNvMXQ0K2hYYzdBOXRCcWZDRjlBYWhLbXZMOEY2SEFURm5YeGhkaWdIK0NEVnhUUUsxdVB0bkQ5N3RJK3NIMktOdTNyVVBMd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjhfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negppeEx5Z0FKRWpHRWRhTk9qTTNJSHFoamR1c3d2aWcrMW5nZG83RzQyRnE0aGMxU1l1UFpFMFIxcVVHRitYUzYxMkV5SnpTcUdhZnhPKzE2SmRDQ09EZz09Cg==",
+      "size": 53836086,
+      "sha256": "1ab4f8005d6ad6fb3723b125bc33ca1b37d80b47816ed62bde9092ebbe45dfb1"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier-Server_2.0.28_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcHNPb2pvUzF3VDdnL0tlN0p6eWZiYldUblBHYTRFRkEyeUFqZHJBYkgrQ3pyZXJpSGRxYXZpK3NmN2dWQ3NnanhlRlFuL2RQVFlFc0RNWFl0SDdSUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjhfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CkhwZlZ2TlA2bFY2N2dwLyt2SGlLYjVHR0pkaW1VN0Zmd3B3bkoraEVCeUZ1WDd2Y0p0YW5UenhqU0JSNEpjK2RiNmJBMDBsUGpVcjBpZjdVVE9aRENnPT0K",
+      "size": 55264597,
+      "sha256": "fb71554426bc3868b1211dfb4aa3f2ca4e47897239f501d670602bf2c72c509b"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "server",
+    "name": "Beta 1.0.28",
+    "sequence": 21,
+    "signed_at": "2026-12-11T19:11:05Z",
+    "expires_at": "2027-02-09T19:11:05Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
