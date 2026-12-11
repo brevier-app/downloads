@@ -1,22 +1,22 @@
 {
-  "version": "2.0.23",
-  "notes": "# Beta 1.0.23 · December 2026\n\n## Things that behave better\n- A safety fix: after you move Brevier's data to a new folder, agents, routines and the nightly memory tidy-up can no longer read the copies the move left in the old folder. The code there stays readable as before.\n- Downloading Claude no longer gives up partway through when the disk is slow or busy.\n- Smaller fixes and tidy-ups.\n\n## Computer use\n- A safety fix: when you turn off an agent's \"Read your email\", \"Read and write its own notes and memory\" or \"Use this Mac\" while it is using this Mac, its run stops at once, and everything it started in its terminal ends with it.\n- A safety fix: an agent's terminal can no longer start a separate terminal session, or reach your own tmux or screen sessions.\n- A safety fix: an agent that isn't allowed to read your email can no longer read the email routines' records from its terminal.\n- tmux and screen now always ask you first.\n",
-  "pub_date": "2026-12-10T20:21:01Z",
+  "version": "2.0.24",
+  "notes": "# Beta 1.0.24 · December 2026\n\n## Things that behave better\n- When you ask an agent to check your email, it now also sees mail from the last two days that a routine has already archived, so it no longer tells you someone hasn't replied when they have.\n- Smaller fixes and tidy-ups.\n",
+  "pub_date": "2026-12-11T02:33:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.23/Brevier_2.0.23_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdU5zRFM2K3NrOFpseU10OUVRcWZVTTN1ZldxWFpWVnRoS2J1Y1RMNWI3RDlYa3FneTA2Vk43SG5JYUdUTGxXQVJ3Z3JvV3VFVkFPRE9rTVBYQk12UVk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5MzQwNjEJZmlsZTpCcmV2aWVyXzIuMC4yM19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Cnl4WHFZMHM2bXlxUWViTTJKTXArbXZDRjI3YXRNaHdSVVh2cjVRVzRmNWViOFRDeStBVk1KTUpxVlNhQzM4Si91Q292K3B1RWNIOHZnazJSeENtRENnPT0K",
-      "size": 5337131,
-      "sha256": "bf2210d0b827cfaf522ce8540be8b390efae7de9af00e53ede475e95e892997c"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.24/Brevier_2.0.24_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjJZK2E5d0g4akdFcmQxV3pCcGVINjAyMGNnSE40TFhMZFM3Y1ZhVkJUS280Uzd0YmlJUnk4ODk5MVg0bEFXS0lVVnlWcEUreTBZdnQ2L1FqY0lQdzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NTYzODcJZmlsZTpCcmV2aWVyXzIuMC4yNF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ckx3K2xkZVFFNGpwTXJtcWxCelBYSHVhVkFUMzBROVVDTitJRGtrQzZkN3JOaUZNSVFRTTM4WW1yMHFJS0JnaGRXdFdxeklvR1E5SDlpMDV5bVZxTkFBPT0K",
+      "size": 5337679,
+      "sha256": "fe1807d268a4db179ec31c2bc8d336ee5f648364ad51a5da3dd12c74b9eda1da"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.23",
-    "sequence": 23,
-    "signed_at": "2026-12-10T20:21:01Z",
-    "expires_at": "2027-02-08T20:21:01Z",
+    "name": "Beta 1.0.24",
+    "sequence": 24,
+    "signed_at": "2026-12-11T02:33:07Z",
+    "expires_at": "2027-02-09T02:33:07Z",
     "update_from": {
       "kind": "any"
     },
