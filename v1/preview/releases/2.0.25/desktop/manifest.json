@@ -1,0 +1,28 @@
+{
+  "version": "2.0.25",
+  "notes": "# Beta 1.0.25 · December 2026\n\n## Things that behave better\n- Agents have their notes ready when a conversation starts. Before, the first lookup after a quiet spell often ran out of time, and the agent answered without what it knew about you.\n- Smaller fixes and tidy-ups.\n",
+  "pub_date": "2026-12-11T07:54:41Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.25/Brevier_2.0.25_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqakpMNjNhYWxFbDVud1lUNndHMzd2NmNYL1dmdkFNaG40WWRDbmlwcDRUMytDSEEvN0owcnZSZ0orNFBxeU1yRmYweXpPdGQ0aFE5ZUVrU3FiYWxkd289CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NzU2ODEJZmlsZTpCcmV2aWVyXzIuMC4yNV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkI0WkRwK0I5b1V2ZDFPMzNkcDNnQnFMb29IeUl1NjZvQVJrNUFGc2RJa2tyVmYreDB1U1laTGd6UUpBRTFCTVhicFN0RmJ3RUd2ejRGVzNLbUNoSUFBPT0K",
+      "size": 5337093,
+      "sha256": "4615b5159574ce4eaa48a97d2275e657edf2f06a8651b694b8c9aac2105a096c"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.25",
+    "sequence": 25,
+    "signed_at": "2026-12-11T07:54:41Z",
+    "expires_at": "2027-02-09T07:54:41Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
