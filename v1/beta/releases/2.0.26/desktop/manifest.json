@@ -1,0 +1,28 @@
+{
+  "version": "2.0.26",
+  "notes": "# Beta 1.0.26 · December 2026\n\n## Things that behave better\n- Long messages get the full notes lookup too. Before, an agent matched a message longer than a couple of sentences against its notes by exact words only, so it missed notes that said the same thing differently.\n",
+  "pub_date": "2026-12-11T10:50:12Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.26/Brevier_2.0.26_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb2N3YTB5dk15RmkzNVB5bURUTDBNdzFOZktxSktxcWE4SG9CdWw2dkVYQkl0d1V6S0tsWUMvSUNPK3MrcjhLVDByL3NWQ3hURG5GUTdBOFNrbVlQQUE9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5ODYyMTIJZmlsZTpCcmV2aWVyXzIuMC4yNl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkdocjcwM3ZyMUcwQmdJRmlNQjc3c2REMnJ5VUlqWStXSlZ0U2VFNjUzZzUrVVpoZmtHNzRzMXpKRHphMEdhR1BwQ3RnbkNkMkNSS1o4aW51UGNxcERRPT0K",
+      "size": 5337314,
+      "sha256": "14e69021d61f924c7ac7be9a9cbf1c39a880736d36d12baa09f0be061adc849e"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "desktop",
+    "name": "Beta 1.0.26",
+    "sequence": 19,
+    "signed_at": "2026-12-11T15:13:28Z",
+    "expires_at": "2027-02-09T15:13:28Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
