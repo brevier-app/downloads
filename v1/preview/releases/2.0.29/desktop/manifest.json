@@ -1,0 +1,28 @@
+{
+  "version": "2.0.29",
+  "notes": "# Beta 1.0.29 · December 2026\n\n## Things that behave better\n- Routines that run as you get the full notes lookup. Before, a routine starting on a busy Mac could run with notes matched by exact words only, or with none.\n",
+  "pub_date": "2026-12-11T23:38:14Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.29/Brevier_2.0.29_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcmpHQU5PUWFQdmJQMG1YTVhsdWJrZldtODlHdDZKR2VFY3BDZlZKYUtrbStOMWM4WmpJdlZNaXZsa1FCNGZHOE9YQTNEY0FPNy9NRDVsVVVEbHErUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMzIyOTQJZmlsZTpCcmV2aWVyXzIuMC4yOV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CmF2L21DQURSZ0JqeUVxcStrVDNqTzdTUldGQzh0WjZRZk95Vzh2U0R4Yk5NUEUxbC9vRDVQQWMxUklubkExN2VHS285UUdSenZhMytWUlhTVHUwZkN3PT0K",
+      "size": 5337031,
+      "sha256": "c20112430ea3e50378c953c316ef56e3f54d141b8bd969c0c885a041de0278c7"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.29",
+    "sequence": 29,
+    "signed_at": "2026-12-11T23:38:14Z",
+    "expires_at": "2027-02-09T23:38:14Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
