@@ -1,0 +1,36 @@
+{
+  "version": "2.0.26",
+  "notes": "# Beta 1.0.26 · December 2026\n\n## Things that behave better\n- Long messages get the full notes lookup too. Before, an agent matched a message longer than a couple of sentences against its notes by exact words only, so it missed notes that said the same thing differently.\n",
+  "pub_date": "2026-12-11T10:50:12Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.26/Brevier-Server_2.0.26_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaWwybWk4TFpiWjZXOFB4RzY2dDU2YXFRUWFGWldOMEJ2SjJnTVoyNVZWQ1JwaGpoOE9OTjVVWThKL1dRbmczaitnaC8zSXhkaDFvZ2ZvblRRTmtaUWM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5ODYyMTIJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpKM044SldESjVxV2M2aDJ3U3NtNjhaN2RBNFh0T3lGRXMyWFlaTFVJSE9rcWpyOTcvekNCWWpLQ0RhV0VkdVNmbUVSZVFQSHRCNnZQR3ZOWDlWelFCQT09Cg==",
+      "size": 53842143,
+      "sha256": "2be4e3e64289bd3713f50ce578b30ae27cdec5b6229916c00dde5326999b9b70"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.26/Brevier-Server_2.0.26_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbDMyVDB2MlBkS0NRNk1FY2VJbjZORW1ZNHZkY0xOaFh0OEJVbFFCZDRxUUt1cWlKZFRSQnNDcHVxQUFMNlhtK3Z1ajB3Ky80cmtUNll2Z0tXTnVwQWc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5ODYyMTIJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Ci8xbmpWZFZUMUxPd2ZYdlJ5QTVXb1NqNXlFaTMrWlFBc2VpMmVEUytaMzB6S09aSHMvNXNYL0J6ZnlURnd1SWErYzJoYVhhYitobE45WGVlSXJWU0NRPT0K",
+      "size": 55271292,
+      "sha256": "bc24c94769c50f9b6aa5b5faec006cb2157a31f898550e2a95602d8f79f678a5"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.26",
+    "sequence": 26,
+    "signed_at": "2026-12-11T10:50:12Z",
+    "expires_at": "2027-02-09T10:50:12Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
