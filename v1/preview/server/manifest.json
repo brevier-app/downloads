@@ -1,28 +1,28 @@
 {
-  "version": "2.0.25",
-  "notes": "# Beta 1.0.25 · December 2026\n\n## Things that behave better\n- Agents have their notes ready when a conversation starts. Before, the first lookup after a quiet spell often ran out of time, and the agent answered without what it knew about you.\n- Smaller fixes and tidy-ups.\n",
-  "pub_date": "2026-12-11T07:54:41Z",
+  "version": "2.0.26",
+  "notes": "# Beta 1.0.26 · December 2026\n\n## Things that behave better\n- Long messages get the full notes lookup too. Before, an agent matched a message longer than a couple of sentences against its notes by exact words only, so it missed notes that said the same thing differently.\n",
+  "pub_date": "2026-12-11T10:50:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.25/Brevier-Server_2.0.25_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb0FQRzNqd3J6YVNhVTZVQk9KdDZWdjF5ak9LVXl2Qnd1ZXVqcTg2TW52OEtHN055aUxnR0NNWFEyckpDOGNpdHAwWlQ4aGZJcmRINTRZNDdxdmhydzg9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NzU2ODEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjVfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpUSlVsdlZIV24zMVhpc3NrMlVNQ0VvTmtCYUh6ZFhlNjQ1aTQrTkRmWDl2aStITE1GSkpBenlOVXJTM0R1WGpabGtEQ0l5T2t6RFNNNXluZDd6RzZCZz09Cg==",
-      "size": 53839059,
-      "sha256": "b250a282316636c205e2e5656f70a71f7ef780c6d4c4423473dbe8082d320e6b"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.26/Brevier-Server_2.0.26_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaWwybWk4TFpiWjZXOFB4RzY2dDU2YXFRUWFGWldOMEJ2SjJnTVoyNVZWQ1JwaGpoOE9OTjVVWThKL1dRbmczaitnaC8zSXhkaDFvZ2ZvblRRTmtaUWM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5ODYyMTIJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpKM044SldESjVxV2M2aDJ3U3NtNjhaN2RBNFh0T3lGRXMyWFlaTFVJSE9rcWpyOTcvekNCWWpLQ0RhV0VkdVNmbUVSZVFQSHRCNnZQR3ZOWDlWelFCQT09Cg==",
+      "size": 53842143,
+      "sha256": "2be4e3e64289bd3713f50ce578b30ae27cdec5b6229916c00dde5326999b9b70"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.25/Brevier-Server_2.0.25_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcGFRYlVheUlxOTZObkF3a1Q3T0dPZ0pTWXlCTFB4Wm5jTk84RW1ITC9GRWxveHhrVGcxNWllMVVvbk43SG44VlhVUlBWZXZPbUF0NWZGSUp0NGpmUXc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NzU2ODEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjVfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmVFV3NzdGxMUEUrSmNyazBFc0U5Slgwb3gvME55NVVHenQ3TFBvdWlLdzlmSy9FVEJNd1lQSjJya2t1VVFEQlJic09XbXM4TmdKblNJZFRmNmc0NkFnPT0K",
-      "size": 55276387,
-      "sha256": "9ef2af979de3286fd397533e9576dbcadba23bf9dd52767820024cf76227b172"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.26/Brevier-Server_2.0.26_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbDMyVDB2MlBkS0NRNk1FY2VJbjZORW1ZNHZkY0xOaFh0OEJVbFFCZDRxUUt1cWlKZFRSQnNDcHVxQUFMNlhtK3Z1ajB3Ky80cmtUNll2Z0tXTnVwQWc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5ODYyMTIJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Ci8xbmpWZFZUMUxPd2ZYdlJ5QTVXb1NqNXlFaTMrWlFBc2VpMmVEUytaMzB6S09aSHMvNXNYL0J6ZnlURnd1SWErYzJoYVhhYitobE45WGVlSXJWU0NRPT0K",
+      "size": 55271292,
+      "sha256": "bc24c94769c50f9b6aa5b5faec006cb2157a31f898550e2a95602d8f79f678a5"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.25",
-    "sequence": 25,
-    "signed_at": "2026-12-11T07:54:41Z",
-    "expires_at": "2027-02-09T07:54:41Z",
+    "name": "Beta 1.0.26",
+    "sequence": 26,
+    "signed_at": "2026-12-11T10:50:12Z",
+    "expires_at": "2027-02-09T10:50:12Z",
     "update_from": {
       "kind": "any"
     },
