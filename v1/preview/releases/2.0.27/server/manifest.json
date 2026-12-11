@@ -1,0 +1,36 @@
+{
+  "version": "2.0.27",
+  "notes": "# Beta 1.0.27 · December 2026\n\n## Things that behave better\n- Computer use respects Email being off. Before, with Mail removed or not set up, a terminal that computer use opened could still read stored mail records.\n- After the server restarts, any terminal that a cut-off computer-use run left open is closed.\n- Routines no longer leave an unused folder behind on every run.\n",
+  "pub_date": "2026-12-11T15:58:14Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.27/Brevier-Server_2.0.27_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjN1L0I1NS95S3ZHWWdWK1FmUGwxekpwWjgxNEZ0RUhLSFpxb1hyUyt5aEVaTnY0UmZLQ0VPNkVOM25KSkV3dDI3TkhBK0ZzZkZyUlNYMmFTWmdNd1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMDQ2OTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpmWHBrYWl4QWUxeUt3QWU1VkxPUCs2ZkZhbk9wSnZHdUFwSnNncmMvU3RnYTBGWGRwVDB4UHpwUzVPdVIvdUV5ekljOG9pZzlZUm9tRmU2S0NVc1FBQT09Cg==",
+      "size": 53839533,
+      "sha256": "1c2f57484487311ca68bc108e22c327b91d063df481f72e559b32ed672a7486e"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.27/Brevier-Server_2.0.27_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbUhCbFRudGVrVXViUXp4cDYwU0VNVVFtYTA3YXpTWUdJVWlWRFFuQ3FOSTcxMlQvcFV5Wjlxdk9KQlVuTDJJSXRvQWxNck13MmtjbmVsRXI1RXNtQTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMDQ2OTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cms0eGV4TXJyZjBDR1BBS3FEVVJVY0RoRU56VTlJYUNVbnIzRjZud0xDMHNmSWFlVklod1FpbHdyZXZMcTdyWDZsTzZsMXY2eEpUTGd5RCtzYUtxVEN3PT0K",
+      "size": 55268924,
+      "sha256": "dfed12e27a2a49bd7e7835e16d53a5e660530562ca47c96782911ab5dc99c59f"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.27",
+    "sequence": 27,
+    "signed_at": "2026-12-11T15:58:14Z",
+    "expires_at": "2027-02-09T15:58:14Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
