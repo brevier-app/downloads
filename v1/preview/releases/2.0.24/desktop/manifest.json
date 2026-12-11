@@ -1,0 +1,28 @@
+{
+  "version": "2.0.24",
+  "notes": "# Beta 1.0.24 · December 2026\n\n## Things that behave better\n- When you ask an agent to check your email, it now also sees mail from the last two days that a routine has already archived, so it no longer tells you someone hasn't replied when they have.\n- Smaller fixes and tidy-ups.\n",
+  "pub_date": "2026-12-11T02:33:07Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.24/Brevier_2.0.24_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjJZK2E5d0g4akdFcmQxV3pCcGVINjAyMGNnSE40TFhMZFM3Y1ZhVkJUS280Uzd0YmlJUnk4ODk5MVg0bEFXS0lVVnlWcEUreTBZdnQ2L1FqY0lQdzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NTYzODcJZmlsZTpCcmV2aWVyXzIuMC4yNF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ckx3K2xkZVFFNGpwTXJtcWxCelBYSHVhVkFUMzBROVVDTitJRGtrQzZkN3JOaUZNSVFRTTM4WW1yMHFJS0JnaGRXdFdxeklvR1E5SDlpMDV5bVZxTkFBPT0K",
+      "size": 5337679,
+      "sha256": "fe1807d268a4db179ec31c2bc8d336ee5f648364ad51a5da3dd12c74b9eda1da"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.24",
+    "sequence": 24,
+    "signed_at": "2026-12-11T02:33:07Z",
+    "expires_at": "2027-02-09T02:33:07Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
