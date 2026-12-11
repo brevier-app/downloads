@@ -1,28 +1,28 @@
 {
-  "version": "2.0.27",
-  "notes": "# Beta 1.0.27 · December 2026\n\n## Things that behave better\n- Computer use respects Email being off. Before, with Mail removed or not set up, a terminal that computer use opened could still read stored mail records.\n- After the server restarts, any terminal that a cut-off computer-use run left open is closed.\n- Routines no longer leave an unused folder behind on every run.\n",
-  "pub_date": "2026-12-11T15:58:14Z",
+  "version": "2.0.28",
+  "notes": "# Beta 1.0.28 · December 2026\n\n## Things that behave better\n- The first message after a quiet spell gets the full notes lookup too. Before, an agent that had been idle for half an hour matched that first message against its notes by exact words only.\n",
+  "pub_date": "2026-12-11T18:49:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.27/Brevier-Server_2.0.27_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbjN1L0I1NS95S3ZHWWdWK1FmUGwxekpwWjgxNEZ0RUhLSFpxb1hyUyt5aEVaTnY0UmZLQ0VPNkVOM25KSkV3dDI3TkhBK0ZzZkZyUlNYMmFTWmdNd1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMDQ2OTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpmWHBrYWl4QWUxeUt3QWU1VkxPUCs2ZkZhbk9wSnZHdUFwSnNncmMvU3RnYTBGWGRwVDB4UHpwUzVPdVIvdUV5ekljOG9pZzlZUm9tRmU2S0NVc1FBQT09Cg==",
-      "size": 53839533,
-      "sha256": "1c2f57484487311ca68bc108e22c327b91d063df481f72e559b32ed672a7486e"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier-Server_2.0.28_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcmppYTJYV0o4eE1FekNvMXQ0K2hYYzdBOXRCcWZDRjlBYWhLbXZMOEY2SEFURm5YeGhkaWdIK0NEVnhUUUsxdVB0bkQ5N3RJK3NIMktOdTNyVVBMd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjhfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negppeEx5Z0FKRWpHRWRhTk9qTTNJSHFoamR1c3d2aWcrMW5nZG83RzQyRnE0aGMxU1l1UFpFMFIxcVVHRitYUzYxMkV5SnpTcUdhZnhPKzE2SmRDQ09EZz09Cg==",
+      "size": 53836086,
+      "sha256": "1ab4f8005d6ad6fb3723b125bc33ca1b37d80b47816ed62bde9092ebbe45dfb1"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.27/Brevier-Server_2.0.27_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbUhCbFRudGVrVXViUXp4cDYwU0VNVVFtYTA3YXpTWUdJVWlWRFFuQ3FOSTcxMlQvcFV5Wjlxdk9KQlVuTDJJSXRvQWxNck13MmtjbmVsRXI1RXNtQTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMDQ2OTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cms0eGV4TXJyZjBDR1BBS3FEVVJVY0RoRU56VTlJYUNVbnIzRjZud0xDMHNmSWFlVklod1FpbHdyZXZMcTdyWDZsTzZsMXY2eEpUTGd5RCtzYUtxVEN3PT0K",
-      "size": 55268924,
-      "sha256": "dfed12e27a2a49bd7e7835e16d53a5e660530562ca47c96782911ab5dc99c59f"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier-Server_2.0.28_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcHNPb2pvUzF3VDdnL0tlN0p6eWZiYldUblBHYTRFRkEyeUFqZHJBYkgrQ3pyZXJpSGRxYXZpK3NmN2dWQ3NnanhlRlFuL2RQVFlFc0RNWFl0SDdSUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjhfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CkhwZlZ2TlA2bFY2N2dwLyt2SGlLYjVHR0pkaW1VN0Zmd3B3bkoraEVCeUZ1WDd2Y0p0YW5UenhqU0JSNEpjK2RiNmJBMDBsUGpVcjBpZjdVVE9aRENnPT0K",
+      "size": 55264597,
+      "sha256": "fb71554426bc3868b1211dfb4aa3f2ca4e47897239f501d670602bf2c72c509b"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "server",
-    "name": "Beta 1.0.27",
-    "sequence": 20,
-    "signed_at": "2026-12-11T16:19:22Z",
-    "expires_at": "2027-02-09T16:19:22Z",
+    "name": "Beta 1.0.28",
+    "sequence": 21,
+    "signed_at": "2026-12-11T19:11:05Z",
+    "expires_at": "2027-02-09T19:11:05Z",
     "update_from": {
       "kind": "any"
     },

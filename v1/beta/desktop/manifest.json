@@ -1,22 +1,22 @@
 {
-  "version": "2.0.27",
-  "notes": "# Beta 1.0.27 · December 2026\n\n## Things that behave better\n- Computer use respects Email being off. Before, with Mail removed or not set up, a terminal that computer use opened could still read stored mail records.\n- After the server restarts, any terminal that a cut-off computer-use run left open is closed.\n- Routines no longer leave an unused folder behind on every run.\n",
-  "pub_date": "2026-12-11T15:58:14Z",
+  "version": "2.0.28",
+  "notes": "# Beta 1.0.28 · December 2026\n\n## Things that behave better\n- The first message after a quiet spell gets the full notes lookup too. Before, an agent that had been idle for half an hour matched that first message against its notes by exact words only.\n",
+  "pub_date": "2026-12-11T18:49:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.27/Brevier_2.0.27_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbmxjd0xUUlhkOFlweEFhM0NFQmVJRU8yNVRTakRjaHVSQW1lUkJ0QWRrVUVLSHNWT09yVmV3MUt1bDNHVVRWeDFyL2NNUXRQdDhWWjRsTmIrMHorQU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMDQ2OTQJZmlsZTpCcmV2aWVyXzIuMC4yN19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CmJzOHJCdkdTMk9DTlN5c2hVd0xzcHhuOTlFYWMvSTllUjl4K3hVU0Q0MVFmemR2b2gwZHQ1Q2hnVlpXZEpxTnRZMUJiTUFhc3Qreit3aVlVSExzakJBPT0K",
-      "size": 5337185,
-      "sha256": "3cef70d6ef07b7dea3a01bb703890f4ffc30efaaeea022c6096ba411b23c2b2e"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier_2.0.28_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcWhKZitaRjJHQ3RTOHZZU1ErSXRqZmd2NkY4Q0pKYWdTZDVvRWh3c0hmY1A0cUVTVWVsNS9GTVphZ2htTkpMb1NNb3lhNG92djROcENVTEdtNktkZ0k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyXzIuMC4yOF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ck0wTmRKKzFUY21uWnltcTZTSzJJUkp6WkhrUkdrWW9TTEsxbG5aY1liQzFSakRLZ1BBQmJnNy9WNWdZSTREQ1NIOFZrN1Jqc0dhZzdhQndqQ3RyL0J3PT0K",
+      "size": 5337373,
+      "sha256": "33ddd1d0c40b30af42e4440369dd2c1abdd5c80da8e3cfc56edc5e1cfde5d789"
     }
   },
   "brevier": {
     "channel": "beta",
     "component": "desktop",
-    "name": "Beta 1.0.27",
-    "sequence": 20,
-    "signed_at": "2026-12-11T16:19:22Z",
-    "expires_at": "2027-02-09T16:19:22Z",
+    "name": "Beta 1.0.28",
+    "sequence": 21,
+    "signed_at": "2026-12-11T19:11:05Z",
+    "expires_at": "2027-02-09T19:11:05Z",
     "update_from": {
       "kind": "any"
     },
