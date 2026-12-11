@@ -1,0 +1,28 @@
+{
+  "version": "2.0.28",
+  "notes": "# Beta 1.0.28 · December 2026\n\n## Things that behave better\n- The first message after a quiet spell gets the full notes lookup too. Before, an agent that had been idle for half an hour matched that first message against its notes by exact words only.\n",
+  "pub_date": "2026-12-11T18:49:35Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.28/Brevier_2.0.28_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcWhKZitaRjJHQ3RTOHZZU1ErSXRqZmd2NkY4Q0pKYWdTZDVvRWh3c0hmY1A0cUVTVWVsNS9GTVphZ2htTkpMb1NNb3lhNG92djROcENVTEdtNktkZ0k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMTQ5NzUJZmlsZTpCcmV2aWVyXzIuMC4yOF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ck0wTmRKKzFUY21uWnltcTZTSzJJUkp6WkhrUkdrWW9TTEsxbG5aY1liQzFSakRLZ1BBQmJnNy9WNWdZSTREQ1NIOFZrN1Jqc0dhZzdhQndqQ3RyL0J3PT0K",
+      "size": 5337373,
+      "sha256": "33ddd1d0c40b30af42e4440369dd2c1abdd5c80da8e3cfc56edc5e1cfde5d789"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "desktop",
+    "name": "Beta 1.0.28",
+    "sequence": 21,
+    "signed_at": "2026-12-11T19:11:05Z",
+    "expires_at": "2027-02-09T19:11:05Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
