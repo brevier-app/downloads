@@ -1,0 +1,36 @@
+{
+  "version": "2.0.24",
+  "notes": "# Beta 1.0.24 · December 2026\n\n## Things that behave better\n- When you ask an agent to check your email, it now also sees mail from the last two days that a routine has already archived, so it no longer tells you someone hasn't replied when they have.\n- Smaller fixes and tidy-ups.\n",
+  "pub_date": "2026-12-11T02:33:07Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.24/Brevier-Server_2.0.24_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdHE0WjgvQjhJVEJoOTEvNTFwcGhON1lKMGpiYXVacWNRSGY1L0JHNjBXT05OWm4xM3gxTm1Pemw1OWl0cnVNMWV0TkxqYXRHSDBEVkdEK2JNRjhSUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NTYzODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjRfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpDTzg3cVdsS0Y1b3VrMWxKOG1UUXhZeUVuaWNjaVZiVTZaZ2VWaDhqRHVjb0pwZXhmUE01QXFaSFFJNTBtbzVPVlh2bXZMSjBUQitUVGEvTjFzQlZEdz09Cg==",
+      "size": 53832227,
+      "sha256": "c50d3c9dd89deffba770d87be6be12d2f40e174e2717c69fea360c313fc61aeb"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.24/Brevier-Server_2.0.24_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbm04Rm1LZWNSVHpMMWkvWVZCeGREM2MvY0VzRENlazhic3ZTak01YnFDcmsyaDJyenVITnVXT0pGTE1ZcGNHKzMreXpjaVBvNFFuNXo4L2pKbFhFQXc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTY5NTYzODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjRfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cm1GaXNxZ2U4U1FXZ09tVVo1NTBSTXhZT1ZOSHozRTVrdmxHell0TVUyY21ubnYwTGxWRm5GSTFZaEF6VmJOaXExVkp6amlWYlBQSXdaSnVFOVJHd0J3PT0K",
+      "size": 55272690,
+      "sha256": "595d52c81d73849229d92864c3a8d9c05f91b08870eb71e960764bd99955d064"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.24",
+    "sequence": 24,
+    "signed_at": "2026-12-11T02:33:07Z",
+    "expires_at": "2027-02-09T02:33:07Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
