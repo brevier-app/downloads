@@ -1,0 +1,36 @@
+{
+  "version": "2.0.29",
+  "notes": "# Beta 1.0.29 · December 2026\n\n## Things that behave better\n- Routines that run as you get the full notes lookup. Before, a routine starting on a busy Mac could run with notes matched by exact words only, or with none.\n",
+  "pub_date": "2026-12-11T23:38:14Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.29/Brevier-Server_2.0.29_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaG02QnVsWmUyV0ltOVRWQVE4K0J1dHIzTzRxa1Q3Q2pHTUVkaERMOVRzWjcyNUZLd0c5ZzJQTHF4WUFyU3RUTFF1eWZoUFhVa3J0ZGhiVFNhZmdRdzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMzIyOTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjlfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5nego0WmtjY090YVNuUnlzbEFzN3RzdkV2QURTNFNHeW1iRjF1MzBEbHo3SXdqZkQ5bFQxd3JEZzBEY1JaT2JsS2VIenQ0ZXZhREQwVU4xQWtSaElWSzBDQT09Cg==",
+      "size": 53820611,
+      "sha256": "4f50c41d0d0364ef88c44ed8b612858aa5d1b5bb553f5d44bbc79ff4dfca5dd4"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.29/Brevier-Server_2.0.29_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcXBuUmdnRXdJL08wVmhMSFRkeERZNitucndWaUtlN3V3TVoycTF4UGU0MzQ1L1ZnQ1h5eFFtQ2Zlc0cybENGTUxiRjJvcUpGWVVDZGk3MnVqQkYwQUU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTcwMzIyOTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMjlfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnhoNlp6bnF3aHZvRDlzTGdqaHN5UlVTMWdscXFVbGJDQVhFYlRwcHNFclFjR0p6bUNKdEJuSUlQcGZmaGlaOHNlbUZHUzBBM0VmbHdCY0JHU3plT0JnPT0K",
+      "size": 55233158,
+      "sha256": "e0f318e008ad36218e38cbf4d80e90cdc5450b61aaa3f89e03310a8067ce73ce"
+    }
+  },
+  "brevier": {
+    "channel": "beta",
+    "component": "server",
+    "name": "Beta 1.0.29",
+    "sequence": 22,
+    "signed_at": "2026-12-12T01:03:39Z",
+    "expires_at": "2027-02-10T01:03:39Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
