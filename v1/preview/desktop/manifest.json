@@ -1,22 +1,22 @@
 {
-  "version": "2.0.30",
-  "notes": "# Beta 1.0.30 · December 2026\n\n## New things you can do\n- Your phone can hear when the server goes down, and when it is back. Add Brevier to your phone's Home Screen from its secure address, then turn the alert on in Settings › Connection. The alert is one fixed sentence and carries nothing from your chats.\n- If an update makes the server keep crashing soon after it installed, the watchdog now goes back to the previous version by itself and tells you why. Your chats and data stay as they are, and the copies made before the update are kept.\n\n## Things that behave better\n- When a reply goes quiet for a moment while it is still going, the typing dots come back under it, so a pause no longer looks like the end.\n- Changing what an agent may do while it is finishing background work on its own now takes effect as soon as that work ends. Before, the old permissions stayed until you next wrote to the agent.\n- A routine an agent proposes shows one badge, on Inbox. Before, Plan showed a second badge for the same proposal.\n- Computer use asks you first when Finder can't say which folder a window shows, since it can't check whether that folder is a protected place. The question appears in the chat.\n- Computer use no longer waits two seconds on every step when a browser won't say which page it is showing.\n- Computer-use runs follow your time zone, like routines and reminders already do.\n- The guard that keeps agents from sending anything to Canvas catches more ways of sending, and no longer stops a commit message that merely mentions Canvas.\n- The server download is about 10 MB smaller.\n",
-  "pub_date": "2026-12-16T07:45:46Z",
+  "version": "2.0.31",
+  "notes": "# Beta 1.0.31 · December 2026\n\n## New things you can do\n- Your phone can tell you when an agent is waiting for your approval. It uses the same phone alerts as the server-down alert: turn them on in Settings › Connection. You get one alert while approvals wait, as a fixed sentence with nothing from the approval in it, and a tap opens Approvals.\n\n## Things that behave better\n- Computer use judges a click by the window it actually lands in. Before, a click on a window behind the app in front was judged as if it landed in the app in front. When Brevier can't tell what is under the pointer, it asks you.\n- The approval question says where a click lands, for example \"Click 'Send' in Mail, behind TextEdit?\".\n- After you decline a click, only that same click asked again ends the run. A similar click that lands in a different app now asks you.\n- Opening the address of a page whose package isn't installed says which package it comes with and links to Packages.\n",
+  "pub_date": "2026-12-16T08:52:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.30/Brevier_2.0.30_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqczgra3gzelErT0FDTVl1YW5mQXVEeE1LNXNlRjg1OFh1UU1KV201cjZIVTYxbTVnV3NORkhpVXFyS3lIWWlEUnNaUzdTazVieGZOUjdjaFo4WGQwZ1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MDcxNDYJZmlsZTpCcmV2aWVyXzIuMC4zMF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClMwSVc0QTBOOUlKNzZDbVJKbGJTakZBSUNQVkQ5enJjK0h0WW5qTG95RnlpS2Fsa3VJQk5vcDNzRWhkNFJ3N1BOL3VtdCtLZXU5T3praTFKeTZuR0NnPT0K",
-      "size": 5336407,
-      "sha256": "43088a7611a5965cf0f2384f524e1e7cf89d959b17b3b71378de88ce2aef3985"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.31/Brevier_2.0.31_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcFp3YVFOcmFDWWlrbUhMMDMrMExkc2o3YStBWVlMT0ZxK01TSzFNb1JBbysyV3JVakFFZEgzcUQyQWx2QWxESVNuY0xod2VlSmcvcHdmQlBFSTJCUTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MTExNjMJZmlsZTpCcmV2aWVyXzIuMC4zMV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Cmg0VUFmaEs3UEI2V1lybklaWXBxelRHU3NzQTVzOGxoM0tBbkJ5RVd2ZmRyWURjVG5yRUtTYWZncEV2V1RVd3FyK29veEtkVkZpY2tvVU0wdVlLZkNnPT0K",
+      "size": 5337091,
+      "sha256": "02cddba7c23e2bb654cb4e4e21d2adf7e2a758532610dd81dd2c54e3cdd2e40d"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.30",
-    "sequence": 30,
-    "signed_at": "2026-12-16T07:45:46Z",
-    "expires_at": "2027-02-14T07:45:46Z",
+    "name": "Beta 1.0.31",
+    "sequence": 31,
+    "signed_at": "2026-12-16T08:52:43Z",
+    "expires_at": "2027-02-14T08:52:43Z",
     "update_from": {
       "kind": "any"
     },
