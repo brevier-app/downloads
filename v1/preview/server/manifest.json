@@ -1,28 +1,28 @@
 {
-  "version": "2.0.32",
-  "notes": "# Beta 1.0.32 · December 2026\n\n## New things you can do\n- A morning brief. In Packages › Mac apps, choose a time and days, and each morning your first agent posts today's calendar events and the reminders due today or overdue. If you already have Mac apps, its row shows \"Needs setup\" until you choose a time or press \"Don't send it\"; everything else in the package keeps working meanwhile.\n- With Mac apps installed, your agents can read your calendar: today, or up to 14 days ahead. They could already add events; reading changes nothing.\n- Routines says when a run was late. Under a routine's last-run time you now read \"Ran late (was due 7:00 AM; …)\" when Brevier caught up on a run it missed, or \"Skipped\" for a routine that runs only on time.\n- Packages shows what each package gives your agents, why one isn't available yet, and exactly what removing it keeps.\n\n## Things that behave better\n- A routine that a package set up for you, like the morning brief, can read but not change: anything it wants to add, complete or delete waits for your approval. It reads words other people wrote (a calendar invitation, an email), so it is not treated as you asking.\n- Settings › Connection says plainly what a sleeping Mac does to routines: they wait, and each runs once when it wakes.\n\n## Computer use\n- Setup asks for the permission computer use needs to read Finder's folder and your browser's address. Open Brevier Server's setup, find the computer-use row and click \"Ask now\", then allow each one in the message macOS shows. Until now nothing asked for it, so macOS asked in the middle of a run, where nobody could answer.\n- Computer use never brings up that macOS message in the middle of a run any more.\n- The menu bar says \"Finder not allowed yet\" when that permission is missing, and an approval for a step in Finder says so too, with where to allow it.\n",
-  "pub_date": "2026-12-16T12:27:31Z",
+  "version": "2.0.33",
+  "notes": "# Beta 1.0.33 · December 2026\n\n## New things you can do\n- Page watch: tell an agent to watch a web page, and Brevier tells you when it changes. Install it in Packages, then ask any agent \"watch this address and tell me when it changes\". Each page an agent adds comes to you for approval first, with the whole address shown, because the site sees that address every time it is checked. The server Mac checks each page every hour, and when its text changes your first agent's chat gets a short note saying what changed.\n\n## Things that behave better\n- A morning brief chosen from your laptop or phone is saved switched off, like any routine added from another device. Packages now says so, with a \"Switch it on\" button. Before, it said nothing and the brief never arrived.\n",
+  "pub_date": "2026-12-16T13:36:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.32/Brevier-Server_2.0.32_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbzNYbmZmNmttc2hCS2RPcUxBVitxSGF0dFRKd3lpQ3JRMXZBTWZQOXRpdHdrZW5aUEl3UEhFMXB6V2diMkVrL2c4VG56NVBhbEw4OWdnZXBpYkk1Z1k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjQwNTEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzJfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpQZXRkYnN1VlBPKzNlbHVreXVOY0x3N2MvZW1wUjNZRUlSWFRMcDZXYkhMaW52K2gySFdBZ094azIrN1lGNWRWMHMxcHJweWpHQ20yQ3FxbUhXRnNEUT09Cg==",
-      "size": 51754096,
-      "sha256": "989c0a085da93a1aa775d99c1322f3c2626cbb2a5a4f765ae339477fb5bc64b9"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.33/Brevier-Server_2.0.33_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdmV3TUlWb3oxL29KUmNTNTR5VVFuTm45ZlhuM0ZZOUhiOHJKbUwwaDVjTFhQTVNtYW11dGRYZGRmRUs3T2NGVEZjR0ZrWDYzdjd2RElNQ240Z01YZ1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjgyMTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzNfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpmZExmYVJOSXNrRjEweFpsT3UyQjhkbGVZMElsWWxmaElSR2Z2V1BHOFRsK2FlcVFjblB1U2UvNVloME1GeFBqRmpQcjg1bVNjTFZsY1ZHTC9uSkxEUT09Cg==",
+      "size": 51764341,
+      "sha256": "f2a66a40bf082c76923c6bdb321c12f5a8817f55815c955ac3dee8defe31b633"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.32/Brevier-Server_2.0.32_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa0hCTFV3NFdmeE9BYXpMUVBhb0IxR1M2VXlPemhyL3R3L3FSay9zR2lPczJwdkltdWNud3JGOG9Tbm1LVUdqVWpsUGVjTzMySG53bmVqOHZrWjI1Z2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjQwNTEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzJfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Ck9rM0dRb25QOHNSS1FMTFZyZHlJSTJqd2xaUFFUMlROazlDVUc5ekg0R1RDb2IvbnFlcE9JVFFGNXgyR1hQemxzckVEUXpYTlNrZnRyZFhPbUlmUENRPT0K",
-      "size": 53184511,
-      "sha256": "99f770f191b6c1282b2c9e5a781bc37bae1443361b76b1a5e1d6310b9779373a"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.33/Brevier-Server_2.0.33_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcy9iN0FQYjlsbWFDd0huQXdpWnl6ejd6YTRjU0trSk9Ec1FPTnBFVUx3SThGU0xJTjdDVys0TWZuOHFNNVpiY0xlT1hWem5VM1VkSzJSSk91YWdsd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjgyMTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzNfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6ClFncG1vblpneGtIRGJKZVBvN29RSnZ2cm44dTFweWlKejRKNFdic0VsL3AyOGVkdStlRHFsSXp2dlJ2VjgzMi9MZ3FBZGx1b0JQRUFQYTlmbDNtVUN3PT0K",
+      "size": 53189128,
+      "sha256": "a5d6916eaa054c9c2917d92c2e1c6f5dddf340f2abe2f6f90ae38b4cbfe6b99e"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.32",
-    "sequence": 32,
-    "signed_at": "2026-12-16T12:27:31Z",
-    "expires_at": "2027-02-14T12:27:31Z",
+    "name": "Beta 1.0.33",
+    "sequence": 33,
+    "signed_at": "2026-12-16T13:36:54Z",
+    "expires_at": "2027-02-14T13:36:54Z",
     "update_from": {
       "kind": "any"
     },
