@@ -1,0 +1,36 @@
+{
+  "version": "2.0.30",
+  "notes": "# Beta 1.0.30 · December 2026\n\n## New things you can do\n- Your phone can hear when the server goes down, and when it is back. Add Brevier to your phone's Home Screen from its secure address, then turn the alert on in Settings › Connection. The alert is one fixed sentence and carries nothing from your chats.\n- If an update makes the server keep crashing soon after it installed, the watchdog now goes back to the previous version by itself and tells you why. Your chats and data stay as they are, and the copies made before the update are kept.\n\n## Things that behave better\n- When a reply goes quiet for a moment while it is still going, the typing dots come back under it, so a pause no longer looks like the end.\n- Changing what an agent may do while it is finishing background work on its own now takes effect as soon as that work ends. Before, the old permissions stayed until you next wrote to the agent.\n- A routine an agent proposes shows one badge, on Inbox. Before, Plan showed a second badge for the same proposal.\n- Computer use asks you first when Finder can't say which folder a window shows, since it can't check whether that folder is a protected place. The question appears in the chat.\n- Computer use no longer waits two seconds on every step when a browser won't say which page it is showing.\n- Computer-use runs follow your time zone, like routines and reminders already do.\n- The guard that keeps agents from sending anything to Canvas catches more ways of sending, and no longer stops a commit message that merely mentions Canvas.\n- The server download is about 10 MB smaller.\n",
+  "pub_date": "2026-12-16T07:45:46Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.30/Brevier-Server_2.0.30_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcDRhbFc1R2dkT1ZuekhuRmNSd25jNjRCckUxWnBtMVhQT001azVVSUsvcFlwNWhoMnd2dWljVDEzSWExVEVXOE1IQUNra0FqYjBRYVcybGNqSitVUTg9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MDcxNDYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzBfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpYZHhBVmFjUkxHOTY5ajBLOFZUZEIvV0Q3dXBySG4yejFkM1J6SUhsV3YwMTZHaXBCSGlEZWFKUS9Bd3RhNXc0TjcwUzZpa0t2eGNWbm5lYkMxQWxBQT09Cg==",
+      "size": 51546191,
+      "sha256": "8fc765c4a662e42af045c490887cb39c4c401c8f37eae44adcfdbb1f497469cd"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.30/Brevier-Server_2.0.30_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcHd3dlFPMnJNYW5FbXJyUU5YRkpldTF0L1cvTEhrODBiTDZRN0ZzdVB1dHlDbXExTnhTeUlOaldDbDNMblR5WERYZm1HWGpUS1picWpobm9rekUwZ0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MDcxNDYJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzBfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cko0UlNWZC9QamhITGVYZmtncFNqS1hCb1U5TnUwaWZETkhkN2N6TVZqQ2hFbVlFbTMzTk1rdDFkWVdNU1QwRkNlZDlZYUJTb0F0UXRxR1NMYkhUcEJRPT0K",
+      "size": 52974764,
+      "sha256": "2388a0de613dc7aa16c7b6ba187a0a2a4ac3b2dfba9b0fb71564ff172cd0c602"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.30",
+    "sequence": 30,
+    "signed_at": "2026-12-16T07:45:46Z",
+    "expires_at": "2027-02-14T07:45:46Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
