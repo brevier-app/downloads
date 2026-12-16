@@ -1,0 +1,36 @@
+{
+  "version": "2.0.36",
+  "notes": "# Beta 1.0.36 · December 2026\n\n## Things that behave better\n- When a page check or a digest can't use Claude (signed out, or at your limit), the Routines row now gives Claude's own reason instead of a bare error.\n- Installing the GitHub package no longer asks you to restart the server.\n- Page watch notes leave out mail addresses as well as web addresses, so nothing in a note is a link a page chose.\n",
+  "pub_date": "2026-12-16T18:57:15Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.36/Brevier-Server_2.0.36_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcUdabHFFSU4ycDVpU3dFdEJncFo0Q1ZiejRxbTNpSFNVSmNHUnVsdit2TWpHbzlVRGduVFNpTWJ5MFFIb3FEOGtIcEVUTU9zSTFxWFU3Ni8zOW5ud3M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0NDc0MzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpnL3NXK1NYNldwZUp0cGRUN2c5VXZUczhFUXYyTnV3Mk83cGdnWFVkb2lrZXIrcGV1ejYzQzg0Y3loY2xSQ0ZoZVpXWTV1b0pyeTBlajh4eXFlcDVBQT09Cg==",
+      "size": 51781978,
+      "sha256": "6201893a5741ee2eb811168d6e9343c2ce1823afadca3a5854b8c0c2dcc2eac9"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.36/Brevier-Server_2.0.36_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ24rV0IyVkcvY1ZFdEs2b2pTMXdWeDNUdnNMWllMT0Z3R3JuQ0NGdlAyMUdrbm1qbFNvdTNMNG84YWUvWTdsejBNekY4MVVFNDZnSnNYMTBxUHcvd1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0NDc0MzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnRuTkZkOHpxQ21ocU52OFpSUWVpZU1sVW9CaStnL21ULzcwRWxhYTc2bWsxbndrZW1LdXEvMkdOdkFPNWFuQmo3bTVWVnBSQUppYnYrVndnVW9pTEJBPT0K",
+      "size": 53207688,
+      "sha256": "1a6b97ede6ab567ea9b52eca0bf96770c7f5790596ad4b03841d9f78247dce74"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.36",
+    "sequence": 36,
+    "signed_at": "2026-12-16T18:57:15Z",
+    "expires_at": "2027-02-14T18:57:15Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
