@@ -1,0 +1,36 @@
+{
+  "version": "2.0.31",
+  "notes": "# Beta 1.0.31 · December 2026\n\n## New things you can do\n- Your phone can tell you when an agent is waiting for your approval. It uses the same phone alerts as the server-down alert: turn them on in Settings › Connection. You get one alert while approvals wait, as a fixed sentence with nothing from the approval in it, and a tap opens Approvals.\n\n## Things that behave better\n- Computer use judges a click by the window it actually lands in. Before, a click on a window behind the app in front was judged as if it landed in the app in front. When Brevier can't tell what is under the pointer, it asks you.\n- The approval question says where a click lands, for example \"Click 'Send' in Mail, behind TextEdit?\".\n- After you decline a click, only that same click asked again ends the run. A similar click that lands in a different app now asks you.\n- Opening the address of a page whose package isn't installed says which package it comes with and links to Packages.\n",
+  "pub_date": "2026-12-16T08:52:43Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.31/Brevier-Server_2.0.31_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb0sxenNLb0EzSmJEdmhzUDduVm12Y0pMaGErK0I4TjZ1cEdudks0MzlHaG5xK1lEeXA4aWN6SEZCRnpacmFBTnhkNWZUTWxMRXRVRDNIMGVBdE1FQUE9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MTExNjMJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzFfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpRcmppWHNTdWw3V05lOTNTVGIxUWxEMi9VWWpWODd5RlZhZk9Jd2M0dWRjVTFWRDQ4QTIxM3JJRkFJSmRmVk5yL2wzSXZaOVJMNnNOcWN1SFNhR1RCUT09Cg==",
+      "size": 51560116,
+      "sha256": "92a872a84da29565cd7557cabacdc390954d0a57b2375255da7c76e0cf5032d0"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.31/Brevier-Server_2.0.31_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqb3dWUmlGSWRCZnVycGRvb2pYL0ZsOWNwSERTMFE5WmVpVmxEdlJ4SzBralBOVUg1VTZWcDd5S3dNSDVOaVp1ZXhZSHJxaElrR3Q5MWQycnJKeTkvd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MTExNjMJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzFfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmhNcTI5MWN1dW81eFk0VzVLVm41ZUc0VDlNS0dVTEtEd0NMSUJRZFVFTVgyZmViY1RwS2ZuZkVmWjZVaDUxajBOdm1jSDV3Tk94QnBVeXNpWmVtQ0RnPT0K",
+      "size": 52987886,
+      "sha256": "5eb19981e6b889bfae8acda43bd45bec73c5d347598fb9fa57a067708593b3f9"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.31",
+    "sequence": 31,
+    "signed_at": "2026-12-16T08:52:43Z",
+    "expires_at": "2027-02-14T08:52:43Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
