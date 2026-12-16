@@ -1,22 +1,22 @@
 {
-  "version": "2.0.33",
-  "notes": "# Beta 1.0.33 · December 2026\n\n## New things you can do\n- Page watch: tell an agent to watch a web page, and Brevier tells you when it changes. Install it in Packages, then ask any agent \"watch this address and tell me when it changes\". Each page an agent adds comes to you for approval first, with the whole address shown, because the site sees that address every time it is checked. The server Mac checks each page every hour, and when its text changes your first agent's chat gets a short note saying what changed.\n\n## Things that behave better\n- A morning brief chosen from your laptop or phone is saved switched off, like any routine added from another device. Packages now says so, with a \"Switch it on\" button. Before, it said nothing and the brief never arrived.\n",
-  "pub_date": "2026-12-16T13:36:54Z",
+  "version": "2.0.34",
+  "notes": "# Beta 1.0.34 · December 2026\n\n## Things that behave better\n- The morning brief is now put together by Brevier itself, not written by an agent. You get the same things in a fixed layout: the date, today's events in order with a line when two overlap, then your reminders with the overdue ones first. It uses none of your Claude usage, and the words in a calendar invitation never reach an agent. A brief you already chose keeps its time and days.\n",
+  "pub_date": "2026-12-16T14:09:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.33/Brevier_2.0.33_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcVNlRllvNHJUalJmanpMTnQ5NzBqSlJueUZuVE02TEI1c0RVZzRVblljVTllWmN5SW1rU003UVhhRkUvNzhuQ3pOWlV1MnZFNXd5Q1FKUitsRVFNd3M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjgyMTQJZmlsZTpCcmV2aWVyXzIuMC4zM19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkpHenVMUlpUZERWbWZhQW10amZuYk9TbkFTSmlLOTFZOWorN1diN2ZRQTVMdC9XTFlRK2RxL0dJanJqa0NOaEo3K0NQSkN3YmlEZDhWdzJFQ1IzZEFRPT0K",
-      "size": 5345652,
-      "sha256": "9eae70de4587bc9f3a0679676f2e892353d819437fb69e8f014573d83dc2fa1b"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.34/Brevier_2.0.34_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa2h2c3hDcEp1R1o5SlZLRjR5bzlmSi9YVlErTzg4Y3I0OXVkY1hyZklmSEpxY2VjcUtTaGhSV1hJaWJkOThMVW1wMlEvbCtmeTdqM3ZreVFHdWljZ1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MzAxNjgJZmlsZTpCcmV2aWVyXzIuMC4zNF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClJEdUNiSnVhamZxaHZaVnFkNVJpbm1IbzlmNHpDb3R5TGRjTU14QW5PZVpDZmVnQ1R1QjRIQW9Yd2E5WDRxaXlNT081cVQzZEpKY1hTUVJYOGFIR0RBPT0K",
+      "size": 5344022,
+      "sha256": "c3ecb365950351b4d7b731b46dd414801c636a7ded0f1ea0c002cb9ca4cb956e"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.33",
-    "sequence": 33,
-    "signed_at": "2026-12-16T13:36:54Z",
-    "expires_at": "2027-02-14T13:36:54Z",
+    "name": "Beta 1.0.34",
+    "sequence": 34,
+    "signed_at": "2026-12-16T14:09:28Z",
+    "expires_at": "2027-02-14T14:09:28Z",
     "update_from": {
       "kind": "any"
     },
