@@ -1,0 +1,28 @@
+{
+  "version": "2.0.32",
+  "notes": "# Beta 1.0.32 · December 2026\n\n## New things you can do\n- A morning brief. In Packages › Mac apps, choose a time and days, and each morning your first agent posts today's calendar events and the reminders due today or overdue. If you already have Mac apps, its row shows \"Needs setup\" until you choose a time or press \"Don't send it\"; everything else in the package keeps working meanwhile.\n- With Mac apps installed, your agents can read your calendar: today, or up to 14 days ahead. They could already add events; reading changes nothing.\n- Routines says when a run was late. Under a routine's last-run time you now read \"Ran late (was due 7:00 AM; …)\" when Brevier caught up on a run it missed, or \"Skipped\" for a routine that runs only on time.\n- Packages shows what each package gives your agents, why one isn't available yet, and exactly what removing it keeps.\n\n## Things that behave better\n- A routine that a package set up for you, like the morning brief, can read but not change: anything it wants to add, complete or delete waits for your approval. It reads words other people wrote (a calendar invitation, an email), so it is not treated as you asking.\n- Settings › Connection says plainly what a sleeping Mac does to routines: they wait, and each runs once when it wakes.\n\n## Computer use\n- Setup asks for the permission computer use needs to read Finder's folder and your browser's address. Open Brevier Server's setup, find the computer-use row and click \"Ask now\", then allow each one in the message macOS shows. Until now nothing asked for it, so macOS asked in the middle of a run, where nobody could answer.\n- Computer use never brings up that macOS message in the middle of a run any more.\n- The menu bar says \"Finder not allowed yet\" when that permission is missing, and an approval for a step in Finder says so too, with where to allow it.\n",
+  "pub_date": "2026-12-16T12:27:31Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.32/Brevier_2.0.32_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdnJKVk5wc0J3RU1CSFZjWDdoUGxIME8wekxYbEhuQXkwSndxYXZEcHhJSG95UDlhMDRLUnBOSXJPcmt1OXByTFF4bHVGV282WnJjUW8xUUY3R1V1QTQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjQwNTEJZmlsZTpCcmV2aWVyXzIuMC4zMl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkRPc3Z6RStUdlNKMFRSM2dBWHF6MGNVMzVBT3NGb3BjMjFnVmhwWXYvUnhrUS9tc25PZVBpRjBKcUZ2RTNJLy9USFh0WTg3VUp4bW1OTDBZcXJsREFnPT0K",
+      "size": 5342154,
+      "sha256": "2158b39199abc1e1ac19c1bd16c36558319a9709a580964c0fbf479683ffa3e7"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.32",
+    "sequence": 32,
+    "signed_at": "2026-12-16T12:27:31Z",
+    "expires_at": "2027-02-14T12:27:31Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
