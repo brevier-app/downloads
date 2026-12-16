@@ -1,0 +1,28 @@
+{
+  "version": "2.0.36",
+  "notes": "# Beta 1.0.36 · December 2026\n\n## Things that behave better\n- When a page check or a digest can't use Claude (signed out, or at your limit), the Routines row now gives Claude's own reason instead of a bare error.\n- Installing the GitHub package no longer asks you to restart the server.\n- Page watch notes leave out mail addresses as well as web addresses, so nothing in a note is a link a page chose.\n",
+  "pub_date": "2026-12-16T18:57:15Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.36/Brevier_2.0.36_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ0s3bEMvaTg2dy9lTjR4TnoyblJKa1NSU3BoZXkyM1ltWHpEMkNXRFNQMkNINTdXaTRMV0oyZ055U1E2bzlCRzFxdE9rbFMyMk5QOWovT295d0R1QWc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0NDc0MzUJZmlsZTpCcmV2aWVyXzIuMC4zNl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CnM0dHlYSWc2cTB1Sk96RzYrVGVQcUZzNEh1WTNXTGUyMjdWSE4wSlgwUkIzL0FUSjJtenpCWTZmdXdZS3k3QmI4MnI0S3JZM1E1N1Z0NkM4TStpbENRPT0K",
+      "size": 5346048,
+      "sha256": "e027de38164f55629b9714f68d71bf27bf1f2426cc712fdc23024930bea5d11e"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.36",
+    "sequence": 36,
+    "signed_at": "2026-12-16T18:57:15Z",
+    "expires_at": "2027-02-14T18:57:15Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
