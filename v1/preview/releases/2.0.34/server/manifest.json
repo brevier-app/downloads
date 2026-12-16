@@ -1,0 +1,36 @@
+{
+  "version": "2.0.34",
+  "notes": "# Beta 1.0.34 · December 2026\n\n## Things that behave better\n- The morning brief is now put together by Brevier itself, not written by an agent. You get the same things in a fixed layout: the date, today's events in order with a line when two overlap, then your reminders with the overdue ones first. It uses none of your Claude usage, and the words in a calendar invitation never reach an agent. A brief you already chose keeps its time and days.\n",
+  "pub_date": "2026-12-16T14:09:28Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.34/Brevier-Server_2.0.34_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqalV2MXZVdmxlanMxdHdhUFFzS2krWVVkdHhYM1FEQUNmczl1YzlHTFR0aXNQckt4TTNrWlM0bG9OT2ZIRmp4c1hVQVQ5MTJTdDlqdXgxOXNQUlljUVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MzAxNjgJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzRfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negp2QXpuQzFIOW41MXVWMm93ZERsR01tamdUSk9JVmIrTVJiblVYRUtjU3VkcDNSdE9oQkxzNE5kcS9DeEpIYWJDRXdqS1U2M2JTQXNmb1hzc2hHNjBBUT09Cg==",
+      "size": 51767501,
+      "sha256": "a02d116b23f70a2351101477a79dca87e05af2db5c2516a621f7602312e8d65d"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.34/Brevier-Server_2.0.34_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcnl4a2tJcjJtQ1d2V2FPeW5GYmpMTWpGQVVLSmhxTzFCK1NPR2JKdDJRSUMvbjVudEYxbjdxaWM4UVVhT1dRaXlGelRhcDlSNnpEU2FYamxMV1F1UU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MzAxNjgJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzRfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Cms3N2VqRGJqSG04OGtoSlVBSHZ2WDVTR3RQZzc2SzVzNmFXc0tFcE1wNEhoQW1RMXNtOHBvNWFlU1oyZkFEQmNZQU9hUFBGemlTT1Z4cFUvZWttVENnPT0K",
+      "size": 53192525,
+      "sha256": "ab9e86c45153196c42680b00232a302f6a13695b15f28dc5907f895677469cfa"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.34",
+    "sequence": 34,
+    "signed_at": "2026-12-16T14:09:28Z",
+    "expires_at": "2027-02-14T14:09:28Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
