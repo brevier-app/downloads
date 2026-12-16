@@ -1,0 +1,28 @@
+{
+  "version": "2.0.34",
+  "notes": "# Beta 1.0.34 · December 2026\n\n## Things that behave better\n- The morning brief is now put together by Brevier itself, not written by an agent. You get the same things in a fixed layout: the date, today's events in order with a line when two overlap, then your reminders with the overdue ones first. It uses none of your Claude usage, and the words in a calendar invitation never reach an agent. A brief you already chose keeps its time and days.\n",
+  "pub_date": "2026-12-16T14:09:28Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.34/Brevier_2.0.34_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa2h2c3hDcEp1R1o5SlZLRjR5bzlmSi9YVlErTzg4Y3I0OXVkY1hyZklmSEpxY2VjcUtTaGhSV1hJaWJkOThMVW1wMlEvbCtmeTdqM3ZreVFHdWljZ1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MzAxNjgJZmlsZTpCcmV2aWVyXzIuMC4zNF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClJEdUNiSnVhamZxaHZaVnFkNVJpbm1IbzlmNHpDb3R5TGRjTU14QW5PZVpDZmVnQ1R1QjRIQW9Yd2E5WDRxaXlNT081cVQzZEpKY1hTUVJYOGFIR0RBPT0K",
+      "size": 5344022,
+      "sha256": "c3ecb365950351b4d7b731b46dd414801c636a7ded0f1ea0c002cb9ca4cb956e"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.34",
+    "sequence": 34,
+    "signed_at": "2026-12-16T14:09:28Z",
+    "expires_at": "2027-02-14T14:09:28Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
