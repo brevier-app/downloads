@@ -1,0 +1,36 @@
+{
+  "version": "2.0.33",
+  "notes": "# Beta 1.0.33 · December 2026\n\n## New things you can do\n- Page watch: tell an agent to watch a web page, and Brevier tells you when it changes. Install it in Packages, then ask any agent \"watch this address and tell me when it changes\". Each page an agent adds comes to you for approval first, with the whole address shown, because the site sees that address every time it is checked. The server Mac checks each page every hour, and when its text changes your first agent's chat gets a short note saying what changed.\n\n## Things that behave better\n- A morning brief chosen from your laptop or phone is saved switched off, like any routine added from another device. Packages now says so, with a \"Switch it on\" button. Before, it said nothing and the brief never arrived.\n",
+  "pub_date": "2026-12-16T13:36:54Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.33/Brevier-Server_2.0.33_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdmV3TUlWb3oxL29KUmNTNTR5VVFuTm45ZlhuM0ZZOUhiOHJKbUwwaDVjTFhQTVNtYW11dGRYZGRmRUs3T2NGVEZjR0ZrWDYzdjd2RElNQ240Z01YZ1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjgyMTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzNfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpmZExmYVJOSXNrRjEweFpsT3UyQjhkbGVZMElsWWxmaElSR2Z2V1BHOFRsK2FlcVFjblB1U2UvNVloME1GeFBqRmpQcjg1bVNjTFZsY1ZHTC9uSkxEUT09Cg==",
+      "size": 51764341,
+      "sha256": "f2a66a40bf082c76923c6bdb321c12f5a8817f55815c955ac3dee8defe31b633"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.33/Brevier-Server_2.0.33_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcy9iN0FQYjlsbWFDd0huQXdpWnl6ejd6YTRjU0trSk9Ec1FPTnBFVUx3SThGU0xJTjdDVys0TWZuOHFNNVpiY0xlT1hWem5VM1VkSzJSSk91YWdsd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0MjgyMTQJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzNfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6ClFncG1vblpneGtIRGJKZVBvN29RSnZ2cm44dTFweWlKejRKNFdic0VsL3AyOGVkdStlRHFsSXp2dlJ2VjgzMi9MZ3FBZGx1b0JQRUFQYTlmbDNtVUN3PT0K",
+      "size": 53189128,
+      "sha256": "a5d6916eaa054c9c2917d92c2e1c6f5dddf340f2abe2f6f90ae38b4cbfe6b99e"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.33",
+    "sequence": 33,
+    "signed_at": "2026-12-16T13:36:54Z",
+    "expires_at": "2027-02-14T13:36:54Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
