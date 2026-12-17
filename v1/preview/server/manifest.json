@@ -1,28 +1,28 @@
 {
-  "version": "2.0.36",
-  "notes": "# Beta 1.0.36 · December 2026\n\n## Things that behave better\n- When a page check or a digest can't use Claude (signed out, or at your limit), the Routines row now gives Claude's own reason instead of a bare error.\n- Installing the GitHub package no longer asks you to restart the server.\n- Page watch notes leave out mail addresses as well as web addresses, so nothing in a note is a link a page chose.\n",
-  "pub_date": "2026-12-16T18:57:15Z",
+  "version": "2.0.37",
+  "notes": "# Beta 1.0.37 · December 2026\n\n## New things you can do\n- Open Brevier on your phone. The server now serves the app itself: with Tailscale on the phone, open your server's secure (https) address in the phone's browser, paste the server's token to pair, and add the page to your Home Screen. Before this release a phone could not open the app at all, so the phone alerts described in the notes for Beta 1.0.30 and 1.0.31 could not be turned on by anyone. They can be now, in Settings › Connection on the phone. Opening the app, pairing and answering an approval were tried at phone size against a real server; turning alerts on has not been tried on a real iPhone yet.\n- Phone alerts reach every device that turned them on, up to five. Before, turning them on on a second device replaced the first.\n\n## Things that behave better\n- A command an agent left running in the background, or a helper still working after your turn ended, no longer counts as your request. When it later does something that needs approval, it asks you or is refused, even if you are chatting with that agent at that moment. The same goes for a turn Claude starts by itself when a background task finishes.\n- Each command an agent runs starts in its data folder. A change of folder in one command no longer carries into the next.\n- The built-in scheduled jobs (memory consolidation, system cleanup, routine detection, style refinement, writing style) can no longer fetch pages or search the web.\n- On a server that uses Canvas, agents no longer hold the Canvas sign-in or reach Canvas's sites themselves: the server fetches Canvas files for them.\n- The safety check every agent passes before its sessions start now also checks that Claude shows which message a turn is running. Each agent runs the check once more after this update.\n- In a phone's browser the app's page loads only its own scripts, and the browser forgets its saved chat history when its token is refused.\n- Mail's setup, for when Mail becomes available, explains how to make the Google sign-in file it needs.\n\n## Computer use\n- A run is shown by a short title, with the whole goal folded under it.\n- While a run is going and you are watching, the live view shows the screen at about two frames a second.\n- Fewer steps on slow pages: a click or a keystroke can wait for the page to load as part of the same step, and when the screen changed before a click the agent is given the screen as it is now instead of having to look again.\n",
+  "pub_date": "2026-12-17T11:02:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.36/Brevier-Server_2.0.36_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcUdabHFFSU4ycDVpU3dFdEJncFo0Q1ZiejRxbTNpSFNVSmNHUnVsdit2TWpHbzlVRGduVFNpTWJ5MFFIb3FEOGtIcEVUTU9zSTFxWFU3Ni8zOW5ud3M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0NDc0MzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpnL3NXK1NYNldwZUp0cGRUN2c5VXZUczhFUXYyTnV3Mk83cGdnWFVkb2lrZXIrcGV1ejYzQzg0Y3loY2xSQ0ZoZVpXWTV1b0pyeTBlajh4eXFlcDVBQT09Cg==",
-      "size": 51781978,
-      "sha256": "6201893a5741ee2eb811168d6e9343c2ce1823afadca3a5854b8c0c2dcc2eac9"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.37/Brevier-Server_2.0.37_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa2R6K1lObmI4RUlaZSs0ZXdqQXVYMk51ZHhLbFB0TUxxcHduYndzRnpvcE5WRFhzVVBWUnV2b1ZxT1RMbW9RSFdvK1g1MGNzWHFFRndZeWZ3d2dqZ0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MDUzMzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpuRXRWa1N0VG5KMzMzanB5YzBHcnVFSnAyZnhBTVJra2NsU3Z3dlVma1o0VUo1RVlhY2xkTmlMWCtrMGs0alM3Nkdod3A4SmRsMVdvQytHUk5FVktCdz09Cg==",
+      "size": 52389732,
+      "sha256": "be8bd656993e19b1628e017840c43fc637d70c15ac4052b19b1056b2628bb359"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.36/Brevier-Server_2.0.36_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ24rV0IyVkcvY1ZFdEs2b2pTMXdWeDNUdnNMWllMT0Z3R3JuQ0NGdlAyMUdrbm1qbFNvdTNMNG84YWUvWTdsejBNekY4MVVFNDZnSnNYMTBxUHcvd1U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc0NDc0MzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnRuTkZkOHpxQ21ocU52OFpSUWVpZU1sVW9CaStnL21ULzcwRWxhYTc2bWsxbndrZW1LdXEvMkdOdkFPNWFuQmo3bTVWVnBSQUppYnYrVndnVW9pTEJBPT0K",
-      "size": 53207688,
-      "sha256": "1a6b97ede6ab567ea9b52eca0bf96770c7f5790596ad4b03841d9f78247dce74"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.37/Brevier-Server_2.0.37_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdEtkY0hVSEgzQTJjRWJNaitJOFZ2WFNpQmNuVU5lV1ZVQ3NpQW80QTh3Y1hRRFZBZFhjaERSdmhtQnlzN2xWWWxQcy9xc2QrM2J5TllWMzUydkhkQVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MDUzMzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnFXUWhvYllFTDg2K092c3V4dWR3MDhKNWs3Smo0WkY4QmUyR0E5aUVQR1ZqWFVibHNwYWluOEZTeUd1NVd0a21yMHVuZjVMRjYzMzBsYlVtclVNR0FRPT0K",
+      "size": 53807088,
+      "sha256": "da61c1dee4ab9b8dcd636f2eff90515e2ca094040f6d8ca3b78e7c6d52037844"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.36",
-    "sequence": 36,
-    "signed_at": "2026-12-16T18:57:15Z",
-    "expires_at": "2027-02-14T18:57:15Z",
+    "name": "Beta 1.0.37",
+    "sequence": 37,
+    "signed_at": "2026-12-17T11:02:15Z",
+    "expires_at": "2027-02-15T11:02:15Z",
     "update_from": {
       "kind": "any"
     },
