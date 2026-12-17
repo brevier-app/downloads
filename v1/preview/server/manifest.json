@@ -1,28 +1,28 @@
 {
-  "version": "2.0.37",
-  "notes": "# Beta 1.0.37 · December 2026\n\n## New things you can do\n- Open Brevier on your phone. The server now serves the app itself: with Tailscale on the phone, open your server's secure (https) address in the phone's browser, paste the server's token to pair, and add the page to your Home Screen. Before this release a phone could not open the app at all, so the phone alerts described in the notes for Beta 1.0.30 and 1.0.31 could not be turned on by anyone. They can be now, in Settings › Connection on the phone. Opening the app, pairing and answering an approval were tried at phone size against a real server; turning alerts on has not been tried on a real iPhone yet.\n- Phone alerts reach every device that turned them on, up to five. Before, turning them on on a second device replaced the first.\n\n## Things that behave better\n- A command an agent left running in the background, or a helper still working after your turn ended, no longer counts as your request. When it later does something that needs approval, it asks you or is refused, even if you are chatting with that agent at that moment. The same goes for a turn Claude starts by itself when a background task finishes.\n- Each command an agent runs starts in its data folder. A change of folder in one command no longer carries into the next.\n- The built-in scheduled jobs (memory consolidation, system cleanup, routine detection, style refinement, writing style) can no longer fetch pages or search the web.\n- On a server that uses Canvas, agents no longer hold the Canvas sign-in or reach Canvas's sites themselves: the server fetches Canvas files for them.\n- The safety check every agent passes before its sessions start now also checks that Claude shows which message a turn is running. Each agent runs the check once more after this update.\n- In a phone's browser the app's page loads only its own scripts, and the browser forgets its saved chat history when its token is refused.\n- Mail's setup, for when Mail becomes available, explains how to make the Google sign-in file it needs.\n\n## Computer use\n- A run is shown by a short title, with the whole goal folded under it.\n- While a run is going and you are watching, the live view shows the screen at about two frames a second.\n- Fewer steps on slow pages: a click or a keystroke can wait for the page to load as part of the same step, and when the screen changed before a click the agent is given the screen as it is now instead of having to look again.\n",
-  "pub_date": "2026-12-17T11:02:15Z",
+  "version": "2.0.38",
+  "notes": "# Beta 1.0.38 · December 2026\n\n## Things that behave better\n- On a phone, a chat you come back to shows everything said since. In Beta 1.0.37, which went to nobody, a chat opened as it was on your last visit and the replies that came in meanwhile were missing. The copy kept on the phone is now used only when the server can't be reached.\n- After the server refuses a phone's token, that phone no longer shows the kept conversation once more before asking to pair again.\n- The pairing form in a browser no longer calls the token \"the older way\": there it is the way in. On a phone, add Brevier to the Home Screen first and pair from there.\n",
+  "pub_date": "2026-12-17T13:19:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.37/Brevier-Server_2.0.37_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa2R6K1lObmI4RUlaZSs0ZXdqQXVYMk51ZHhLbFB0TUxxcHduYndzRnpvcE5WRFhzVVBWUnV2b1ZxT1RMbW9RSFdvK1g1MGNzWHFFRndZeWZ3d2dqZ0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MDUzMzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpuRXRWa1N0VG5KMzMzanB5YzBHcnVFSnAyZnhBTVJra2NsU3Z3dlVma1o0VUo1RVlhY2xkTmlMWCtrMGs0alM3Nkdod3A4SmRsMVdvQytHUk5FVktCdz09Cg==",
-      "size": 52389732,
-      "sha256": "be8bd656993e19b1628e017840c43fc637d70c15ac4052b19b1056b2628bb359"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.38/Brevier-Server_2.0.38_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcUpQdnlHWmdTRFB4WGNkWTZIOENEWHJxNHR5L0IydlhZM1J2YmZmNDdQczF6Vml4MVJ3NHFtNnJQTXY5T1JaOTk3VkNyc2NUZzFiUVdRKzBzanJZZzQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MTM1NzEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzhfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpjcldUd1puZnIvWlExSG5RbTlLRzNMRmFyTHdYbm9XUVhvcERGSTgzUmdJRnhsdzBaZzlYTUFRQ1lJNWNMTVArS1k2WHJUQ0JHWHNwSFpWMUIrbUhDUT09Cg==",
+      "size": 52389797,
+      "sha256": "12eb9b4ef4a34b678f86bf0d6be0314e5b63a97348dbc856d363536230bcf6c0"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.37/Brevier-Server_2.0.37_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdEtkY0hVSEgzQTJjRWJNaitJOFZ2WFNpQmNuVU5lV1ZVQ3NpQW80QTh3Y1hRRFZBZFhjaERSdmhtQnlzN2xWWWxQcy9xc2QrM2J5TllWMzUydkhkQVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MDUzMzUJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnFXUWhvYllFTDg2K092c3V4dWR3MDhKNWs3Smo0WkY4QmUyR0E5aUVQR1ZqWFVibHNwYWluOEZTeUd1NVd0a21yMHVuZjVMRjYzMzBsYlVtclVNR0FRPT0K",
-      "size": 53807088,
-      "sha256": "da61c1dee4ab9b8dcd636f2eff90515e2ca094040f6d8ca3b78e7c6d52037844"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.38/Brevier-Server_2.0.38_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqczVqMEhvRUcvMXhPTkZjRVRhUTliNzdySzFRVGYxQXZOOHJ4aFhVUldGcllYUkc5YkdyeStaVGJjVXIxZlRMSzBFU1RzT2JoUEJHMk40NXB6UW5wZzQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MTM1NzEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuMzhfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmdtVExzR1phOXNVTlo1RDRGb1dxL3ZJOHNBdEJtSGlsWS92YUNCWWtZZDRsbWJHRkU3U1piL0F6NER1YkFkQThvNHc4VzZ0UjBQZGNzV3FFektmb0RBPT0K",
+      "size": 53808702,
+      "sha256": "82fe53b634c00aff913116a603497c9ce8c288c30e22f70a0a76b51911ba9d0d"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.37",
-    "sequence": 37,
-    "signed_at": "2026-12-17T11:02:15Z",
-    "expires_at": "2027-02-15T11:02:15Z",
+    "name": "Beta 1.0.38",
+    "sequence": 38,
+    "signed_at": "2026-12-17T13:19:31Z",
+    "expires_at": "2027-02-15T13:19:31Z",
     "update_from": {
       "kind": "any"
     },
