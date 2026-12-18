@@ -1,22 +1,22 @@
 {
-  "version": "2.0.38",
-  "notes": "# Beta 1.0.38 · December 2026\n\n## Things that behave better\n- On a phone, a chat you come back to shows everything said since. In Beta 1.0.37, which went to nobody, a chat opened as it was on your last visit and the replies that came in meanwhile were missing. The copy kept on the phone is now used only when the server can't be reached.\n- After the server refuses a phone's token, that phone no longer shows the kept conversation once more before asking to pair again.\n- The pairing form in a browser no longer calls the token \"the older way\": there it is the way in. On a phone, add Brevier to the Home Screen first and pair from there.\n",
-  "pub_date": "2026-12-17T13:19:31Z",
+  "version": "2.0.39",
+  "notes": "# Beta 1.0.39 · December 2026\n\n## New things you can do\n- Pair a phone with a six-digit code instead of pasting the server's token. On the server Mac, open Brevier Server and choose Show pairing code. On the phone, with Tailscale on, open your server's secure (https) address, add the page to your Home Screen, open it from there and type the six digits. A code can only be shown at the server Mac itself.\n- Get an alert on your phone when an agent has answered, when a reply failed, when a notice or a routine's result lands in an agent's chat, and when your server needs a look. An alert says only which agent it is about, never what was written. The alerts for answers and notices go to a phone that was paired with the code and has alerts turned on in Settings › Connection, and an answer's alert stays quiet while that phone has the app on screen. Tried at phone size against a real server; not yet on a real iPhone's lock screen.\n- Answer any approval from the chat. Whatever an agent is waiting on shows at the end of its chat with Approve and Decline, and the list of chats says which agent waits for your OK.\n- On a server that uses Canvas, paste your school's calendar feed address in the app (Packages › Canvas › Calendar feed), on a phone too. It is sent once and never shown back.\n\n## Things that behave better\n- A chat you open while the agent is still writing shows the words so far and keeps going. Before, the reply appeared only when it was finished.\n- When an approve, a decline or a stop fails, the app says why. Stop is there after you reopen the app in the middle of a reply.\n- On a phone: Return makes a new line and the round button sends; what you typed is no longer replaced by a draft held on another device; the app catches up when you come back to it; tapping an alert takes the open app to the right page; when the app needs a newer version of its page it offers Reload; nothing sits under the screen's rounded edges; the Settings tabs fit.\n- The Overview says in words which of its reads failed.\n- An agent's tools call the server that started them, which matters on a Mac that runs more than one.\n\n## Computer use\n- When the next few steps are predictable (type this, press Tab, type that), the agent now does them in one go instead of looking at the screen between each. On the same tasks this was about a fifth quicker in our tests. Each step is still checked by itself, and a step that needs your OK stops the rest.\n",
+  "pub_date": "2026-12-18T12:01:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.38/Brevier_2.0.38_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbXk5OU16eW9TM1RGTy9Rc2xMSHBXL2xER1JKRC85QVZBRUpLNEpKeG1JVUxUdXR4c3c4aEsrZWQvbzhxZ0QyMlZmM3JxMllsa3NaL3gvRUp2S0IxdzQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1MTM1NzEJZmlsZTpCcmV2aWVyXzIuMC4zOF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkZ2SGtVMUc4R0ZJQ1BLYUwya2RYUTFmMnFVM3JuRGJ1ak1XaDQ3Sll4NjNVWEQ0YnNHZG9zcEwrTjdjOEZaWjBsWkhqZDVLTUxRaks3MlRWVU8yYkFBPT0K",
-      "size": 5348126,
-      "sha256": "36e2163bec9908403f385f0aa43796f5371b52743a14e7ac22adc87eb91ba04e"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.39/Brevier_2.0.39_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqaGliMkl4S2tFWnpDRUZYdytUM20zN29sTDlKRUJodmtFd0p5YjFmdFErSXk0R3ZCQ3F6MVpsUDVWcUF2VWM3dE1GN25oUUczSlp1SExRMUhsZWo0dzg9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc1OTUzMDMJZmlsZTpCcmV2aWVyXzIuMC4zOV9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CkFLbEhvMldFMi9TSUZ2eEhwSXh5aUZzMEh4Umk4SnZ5T2hUWnBxT1pYZlp1NUt4N0FKWkFCWkdUbTV0Z1FDVm9oalQyK2tMSERzaDlQb1J4Ty9SekF3PT0K",
+      "size": 5353498,
+      "sha256": "7967d87afc15287a42c85f0b4cef6edc86ad3338b740aa08b2a1888c2626f4eb"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.38",
-    "sequence": 38,
-    "signed_at": "2026-12-17T13:19:31Z",
-    "expires_at": "2027-02-15T13:19:31Z",
+    "name": "Beta 1.0.39",
+    "sequence": 39,
+    "signed_at": "2026-12-18T12:01:43Z",
+    "expires_at": "2027-02-16T12:01:43Z",
     "update_from": {
       "kind": "any"
     },
