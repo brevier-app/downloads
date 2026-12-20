@@ -1,0 +1,28 @@
+{
+  "version": "2.0.42",
+  "notes": "# Beta 1.0.42 · December 2026\n\n## Things that behave better\n- Stop works in a reply's first moment. A Stop tapped while the agent was still starting used to be lost and the reply or routine ran on; now it ends there, and the message is never sent to Claude. This holds for chat, a running routine, and /stop in Telegram.\n- Home says when you stopped a routine run: \"was stopped by you\", with the time. A run that was ended some other way before it finished says so too.\n",
+  "pub_date": "2026-12-20T15:40:40Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.42/Brevier_2.0.42_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdVk1eUNjQjVQbGNHQWY1MW1WcGsvR2g4VGhLaE5WdldIcmlBbmtpb0xZQXFjc0VLTFRPU2xkaHFDN3dLQWV2TUNiVHZwTVIwUGtiWmh2UENQY1ZZd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc3ODEyNDAJZmlsZTpCcmV2aWVyXzIuMC40Ml9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClNySWMvQ3VETjZEaFpQZTdXTWJaMVdWTGY3eHNERTBHL2cxT29CMzRWcGh4RktpaSs0N0RyMFNoRHJrZ1JZODllK3p3dzdCWVRSQVZIa2Zyai9wNENRPT0K",
+      "size": 5353835,
+      "sha256": "2b62062a69f33d34a7cc9088be895b677dd94f366aa8e26fc861c6e09af98041"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.42",
+    "sequence": 41,
+    "signed_at": "2026-12-20T15:40:40Z",
+    "expires_at": "2027-02-18T15:40:40Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
