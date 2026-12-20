@@ -1,22 +1,22 @@
 {
-  "version": "2.0.40",
-  "notes": "# Beta 1.0.40 · December 2026\n\n## Things that behave better\n- A message sent to an agent that is resting after several failed replies is no longer saved and left unanswered. The app says the agent is resting and that the message was not sent, and keeps what you typed.\n- A reply that fails says something you can act on. When Claude isn't signed in on the server Mac, it says so and says to sign in there. When a reply stopped partway, met a usage limit, or the account is disabled, it shows the server's own sentence, such as when the limit resets or that you can say \"continue\". Any other failure says the reply couldn't be finished and that sending again may work.\n- A routine that reads several web pages at once no longer has some of them refused: past three at a time, a page waits its turn.\n\n## Computer use\n- The check at the end of a task starts from a screenshot it is handed instead of asking for one, so its answer comes sooner (about two seconds in a small trial).\n- The agent no longer adds waiting time after plain clicks and typing; it waits longer only when a page or an app is loading. Not yet measured on whole tasks.\n",
-  "pub_date": "2026-12-19T14:42:33Z",
+  "version": "2.0.42",
+  "notes": "# Beta 1.0.42 · December 2026\n\n## Things that behave better\n- Stop works in a reply's first moment. A Stop tapped while the agent was still starting used to be lost and the reply or routine ran on; now it ends there, and the message is never sent to Claude. This holds for chat, a running routine, and /stop in Telegram.\n- Home says when you stopped a routine run: \"was stopped by you\", with the time. A run that was ended some other way before it finished says so too.\n",
+  "pub_date": "2026-12-20T15:40:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.40/Brevier_2.0.40_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbWVZWjV5L2hZazFqdCtoY09WT1I5cGdiRms5NTZBZHhzcDFILzBFQXJKSWJ3TGVCUGlyK2dVVG9VSkFDNEo5dGFyYTVoTVU0T05EaWdyY2xaZFljZ0E9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc2OTEzNTMJZmlsZTpCcmV2aWVyXzIuMC40MF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ckh3QTFyOHY5cWxwa3NMUlhCVUdDNnBHZ3d5THA5Z0RCRU5zNmJOanN3YytxMGZxSFFGekhnQkFMdThWT2ZhTzVKZE5ibXNpNmRnQjZ2cE9FRnFVeEJnPT0K",
-      "size": 5352934,
-      "sha256": "218b1ba32d2e28288c502626887591a9075ec637b0b5d6d3e6cc23cf9567964f"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.42/Brevier_2.0.42_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdVk1eUNjQjVQbGNHQWY1MW1WcGsvR2g4VGhLaE5WdldIcmlBbmtpb0xZQXFjc0VLTFRPU2xkaHFDN3dLQWV2TUNiVHZwTVIwUGtiWmh2UENQY1ZZd0U9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc3ODEyNDAJZmlsZTpCcmV2aWVyXzIuMC40Ml9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClNySWMvQ3VETjZEaFpQZTdXTWJaMVdWTGY3eHNERTBHL2cxT29CMzRWcGh4RktpaSs0N0RyMFNoRHJrZ1JZODllK3p3dzdCWVRSQVZIa2Zyai9wNENRPT0K",
+      "size": 5353835,
+      "sha256": "2b62062a69f33d34a7cc9088be895b677dd94f366aa8e26fc861c6e09af98041"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.40",
-    "sequence": 40,
-    "signed_at": "2026-12-19T14:42:33Z",
-    "expires_at": "2027-02-17T14:42:33Z",
+    "name": "Beta 1.0.42",
+    "sequence": 41,
+    "signed_at": "2026-12-20T15:40:40Z",
+    "expires_at": "2027-02-18T15:40:40Z",
     "update_from": {
       "kind": "any"
     },
