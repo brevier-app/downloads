@@ -1,28 +1,28 @@
 {
-  "version": "2.0.42",
-  "notes": "# Beta 1.0.42 · December 2026\n\n## Things that behave better\n- Stop works in a reply's first moment. A Stop tapped while the agent was still starting used to be lost and the reply or routine ran on; now it ends there, and the message is never sent to Claude. This holds for chat, a running routine, and /stop in Telegram.\n- Home says when you stopped a routine run: \"was stopped by you\", with the time. A run that was ended some other way before it finished says so too.\n",
-  "pub_date": "2026-12-20T15:40:40Z",
+  "version": "2.0.43",
+  "notes": "# Beta 1.0.43 · December 2026\n\n## New things you can do\n- You can pick Anthropic's newest models for an agent or a routine: Opus 5.6, Sonnet 5.6 and Fable 5.2. A new agent set to Opus or Sonnet gets 5.6. Agents and routines you already have keep the model they were set to until you change it.\n\n## Things that behave better\n- When another agent or a package's routine leaves a background job running, its report can no longer arrive in the middle of your own conversation with that agent.\n- The Routines page refreshes itself every half minute while it is open, so a short run's result shows without reopening the page.\n",
+  "pub_date": "2026-12-22T14:48:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.42/Brevier-Server_2.0.42_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqajVWb1p6bkM1bFU3aWdoVGI1M0lvUTZkNnN6bXJlVWFVYk1iZzNCb3dTbitqL2RCZ0cyVHdPWC9VYmw0WkZucXk5STNwOUUvSndoUmZteG1vQ0xrd1k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc3ODEyNDAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDJfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpaZmd5aitpcFBkT1Rhbnp0eVg3T2c1K3BxcFFWSlJrV2h4NXNmOCtMYUtmNlBxakhYclZ4VFFhMWVkcTFuNWwzc05vemczVmYwTFpRU3pQMnNhZ3NBUT09Cg==",
-      "size": 52391229,
-      "sha256": "58d6d267deed90ccfc327931cbe59a5d376b18c742a69798123f78c6ad20a195"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.43/Brevier-Server_2.0.43_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbmtaV0YxYk1uRFgveG96Znd4VndORFlzTzBMeGtENlhtdzRXL1k1eDgzNHFhYmh5bmx6VFI0eUNHV3prYU1YRTJTTS8wcGhROCtLS0VhdGorb3JyQUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc5NTA4ODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDNfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpSTjFHWkE4MXNTd04rbDJsemRpR3BmSGRxQnlEaGFBbXZUOGN3alBZd1IrTnc5L2VHOXIrakNtc3pUSjZ0NThwL2xCdnU2MFpzRWd1d3pzSTJyL21DZz09Cg==",
+      "size": 52407469,
+      "sha256": "cc9a7b871a2fe10279d1513b61cd85d2c3d5ed4ba316344ec9aa94d653d15777"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.42/Brevier-Server_2.0.42_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcW1oZ1dLOXRuZnl3dVE4SG5uMnc3eUdiYTNBNDBGVDJiRDZuUXNGYkZaYTVJUENDRWptUXBPZ21nNHBKTVRsZGdzbVFKK2I5ZWxaaTNmS3VXYTRyZzQ9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc3ODEyNDAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDJfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CkV5dm14UDMvRnlzQk92anQxUlRLczl3RkRDb1ZaYXJURi9jRGVhVE5DSnAxaTEycUVpOStKZ2tsbWRNR0pHSlZ6dGd5cGMyREM4TTJ2Q09xcG0rU0JnPT0K",
-      "size": 53824230,
-      "sha256": "1f3fdb5e668235e3e00af566df48d65ea42abe7d0f119b70ff098b2983168329"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.43/Brevier-Server_2.0.43_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdE5aeGJHMTJwWnZibm8vRU4vUnJRTTNvMHZaOVAzbmpQRWxLclk0azJ3TzRXTEFGcTZQVDNLalpiY1dUV2tnYkIrcVdpa2JUV2wxaERxenM2aENEZzg9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc5NTA4ODcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDNfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Ck9ENUhTZU5ISm04bUtKTXlMOXE0VTFqMEhnVlE1SmpDVnZzamc1NndGT2N3K2tadDh0bWZ4K1ZYcCtta09SRWJUNmRxK0RjaGpVRFNYRE9WSEdVQkFBPT0K",
+      "size": 53844168,
+      "sha256": "7355c3ccfd089f2ed9d01634cf38076c59b54df0e6d1a0020fa6bc818a50de99"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.42",
-    "sequence": 41,
-    "signed_at": "2026-12-20T15:40:40Z",
-    "expires_at": "2027-02-18T15:40:40Z",
+    "name": "Beta 1.0.43",
+    "sequence": 42,
+    "signed_at": "2026-12-22T14:48:07Z",
+    "expires_at": "2027-02-20T14:48:07Z",
     "update_from": {
       "kind": "any"
     },
