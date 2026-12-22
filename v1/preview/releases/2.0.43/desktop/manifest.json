@@ -1,0 +1,28 @@
+{
+  "version": "2.0.43",
+  "notes": "# Beta 1.0.43 · December 2026\n\n## New things you can do\n- You can pick Anthropic's newest models for an agent or a routine: Opus 5.6, Sonnet 5.6 and Fable 5.2. A new agent set to Opus or Sonnet gets 5.6. Agents and routines you already have keep the model they were set to until you change it.\n\n## Things that behave better\n- When another agent or a package's routine leaves a background job running, its report can no longer arrive in the middle of your own conversation with that agent.\n- The Routines page refreshes itself every half minute while it is open, so a short run's result shows without reopening the page.\n",
+  "pub_date": "2026-12-22T14:48:07Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.43/Brevier_2.0.43_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqazZqU3FBdWRQUGdSbWtvNWE5V0RSWVJzRnJWUjY1Tlc3NmIrZTltYW9EMDRJQmlzbVRYbSs0bzFrc0VBd2V0QTY1Y291d0pYZG9wN3ZlSnRaQnFXZ2M9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTc5NTA4ODcJZmlsZTpCcmV2aWVyXzIuMC40M19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CmFJODA3UWdvZEdYLzhYZjZXQVJEb3lKaXRBVWhmNVp0dit3VEkzSlJyWVpBeUJ2Y25ndkJKTnlwaVM4Y0xoZjRKZjZNbUNqQ1g4WXU1cUZqY0N2ZkN3PT0K",
+      "size": 5354953,
+      "sha256": "3335bc97e3be99c56d4aca4d3cf5487a052935d77b2535261ec2c995815c55e7"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.43",
+    "sequence": 42,
+    "signed_at": "2026-12-22T14:48:07Z",
+    "expires_at": "2027-02-20T14:48:07Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
