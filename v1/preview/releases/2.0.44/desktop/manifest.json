@@ -1,0 +1,28 @@
+{
+  "version": "2.0.44",
+  "notes": "# Beta 1.0.44 · December 2026\n\n## New things you can do\n- You can stop any routine while it runs, a script included, from the app or your phone's browser. Stopping one no longer stops another that runs the same playbook.\n- Brevier warns you a week and a day before your agents' Claude sign-in lapses, and Settings › Agents shows the date.\n\n## Things that behave better\n- A job you left running with an agent now goes on when another agent messages it. If the job does have to stop, that agent's chat tells you.\n- A click you approve goes out even if the window's title changed while you were deciding. Before, it was dropped and you were asked again. If the page moved to another website meanwhile, you are still asked again.\n- You can select and copy the text of a notice.\n- When you ask an agent to look something up through web research or a citation check, your own words no longer bring up an approval card.\n- Page watch no longer blames the websites when your Mac is offline.\n- Saving an agent with a Claude model Brevier doesn't know is refused, and the message says why.\n- On a phone, the pairing screen stays in place when the keyboard opens, and pairing and alerts say what really went wrong.\n- Web research and mail summaries run on Sonnet 5.6. A mail summary that comes out too long is shortened instead of dropped.\n",
+  "pub_date": "2026-12-23T09:50:29Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.44/Brevier_2.0.44_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdmd2ZUV5cjVFYzF0YVZ6M05iVXdDWkE2V20zMEJUZ0c0Y3ZVeTh5aVZwSHFueG9XamhjcTJDT2NJMTdmRTRaY0xoUW5sajVjeVZUS3lodGR6RnVHUWs9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgwMTk0MjkJZmlsZTpCcmV2aWVyXzIuMC40NF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6ClUzWDVmK3prT1pCMTFwN3pGRFp3Nkhia3ZlWUhDdUd6N1JMUzNxN0JmQXM2QnJVMmVzNDduNkhxSWNWdUtWRUhIY1UxSmtLVzJtdktDU25GeVk1M0JnPT0K",
+      "size": 5358505,
+      "sha256": "11b8397c09d5fffcfe8e69f34b9e3326144f14663b179b8e8aaef4525a3bd234"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.44",
+    "sequence": 43,
+    "signed_at": "2026-12-23T09:50:29Z",
+    "expires_at": "2027-02-21T09:50:29Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
