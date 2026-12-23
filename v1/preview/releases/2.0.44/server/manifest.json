@@ -1,0 +1,36 @@
+{
+  "version": "2.0.44",
+  "notes": "# Beta 1.0.44 · December 2026\n\n## New things you can do\n- You can stop any routine while it runs, a script included, from the app or your phone's browser. Stopping one no longer stops another that runs the same playbook.\n- Brevier warns you a week and a day before your agents' Claude sign-in lapses, and Settings › Agents shows the date.\n\n## Things that behave better\n- A job you left running with an agent now goes on when another agent messages it. If the job does have to stop, that agent's chat tells you.\n- A click you approve goes out even if the window's title changed while you were deciding. Before, it was dropped and you were asked again. If the page moved to another website meanwhile, you are still asked again.\n- You can select and copy the text of a notice.\n- When you ask an agent to look something up through web research or a citation check, your own words no longer bring up an approval card.\n- Page watch no longer blames the websites when your Mac is offline.\n- Saving an agent with a Claude model Brevier doesn't know is refused, and the message says why.\n- On a phone, the pairing screen stays in place when the keyboard opens, and pairing and alerts say what really went wrong.\n- Web research and mail summaries run on Sonnet 5.6. A mail summary that comes out too long is shortened instead of dropped.\n",
+  "pub_date": "2026-12-23T09:50:29Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.44/Brevier-Server_2.0.44_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdk5QSW56TEM1SUN2eEE1Zzd1RzVjU09iaWdVMlgyaGdEOGN2MTRaeUtocFJQcmUxSXE3WjBHZlBaVWFNWU5BQWV0eUc3aEdyWU9SeTFZMDhDQXBOUUk9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgwMTk0MjkJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDRfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpkNDg1aDRsZ3pYc0QrYlZtdExialRydmVoSkhRa1o2RnExeGtPZG5oczAvaitiTkJ4aTRaV1hTV29GbVFsUFl1OFR1WGVXK2xLK1kxVGZySWFqdG9Ddz09Cg==",
+      "size": 52418587,
+      "sha256": "df1a03519b5e09765e96ee1d4dac962c7958d666e5222db9e869145ef6f7904b"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.44/Brevier-Server_2.0.44_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqczBKVUhIZTh2cTVsaEt3enkyOHFpdkY2RlFwUy9EWThNV081MTdUVEtSSTdrNjJsVnhOSjBPQXR3LzMvbUM0MHFsNlV1MUhadTRVc3labHZLWVRWQWs9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgwMTk0MjkJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDRfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CnVqSEh2cThtdzNoVVVYT3NrcStsWnkzOG1YbkxPbnhsU2gvc2hZWnZDd1pscUJRR0RaY2VJYnN0UHlQc0M0alNPSjlKVklsSWhjVVc1N0VFRHcybkRnPT0K",
+      "size": 53858121,
+      "sha256": "6e311420fc38e5be85683b56a77017488929c5627f363831de3dd2b314a45739"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.44",
+    "sequence": 43,
+    "signed_at": "2026-12-23T09:50:29Z",
+    "expires_at": "2027-02-21T09:50:29Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
