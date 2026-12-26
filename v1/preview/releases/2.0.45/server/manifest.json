@@ -1,0 +1,36 @@
+{
+  "version": "2.0.45",
+  "notes": "# Beta 1.0.45 · December 2026\n\n## New things you can do\n- Brevier tells you when your Mac can't be reached from your other devices because Tailscale is signed out or switched off, and reminds you from two weeks before its Tailscale sign-in ends.\n\n## Things that behave better\n- After you send a message, the chat follows the reply to its end until you scroll up.\n- The warning before your agents' Claude sign-in lapses now goes by the earliest day it can happen, and Settings shows that day.\n- When a routine's script runs out of time, everything it started stops with it.\n- Changing the server's access token also ends phone alerts for the phones that used the old one.\n- The menu-bar app checks on the server once a minute, so it does less in the background.\n",
+  "pub_date": "2026-12-26T08:35:17Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.45/Brevier-Server_2.0.45_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdnhhZzVVTWdLZ1VldE10ZHRsMTR6cFNFcVNobzIrYTVqWWZpVklGajBpTkhGc2hlbm85MEZ2bVFPZWJqNGxDTGMxNTJXMkxFZlRBeER5NHd2MDg2QXM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgyNzQxMTcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDVfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpNMTViYVVzbkpVWENKRDFSZURqcVBnL1pqbUdKWW9uVXBLdENPSUtCTUNvL1ZveVNOdUU3Y2R6aWsrS3l3QzRlR0NWQ01jSTRNLzJLVmFYeU9BNzNCQT09Cg==",
+      "size": 52415173,
+      "sha256": "0b4425a03c7ed0e807551c6bdbe3bfd0ea6d2e38db0fad48c7188d525f0351b9"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.45/Brevier-Server_2.0.45_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcHZyQk5uK2E1YmhNTXNBWExMVDh1dmFFNlZ3TTh4TXBaSzBtL3J3aWh5VzhLTHdmaHhiS2J4UVlUMWJxUlJSVXMzT1JUVHF6WkhKcmlPQlNhMENuZ2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgyNzQxMTcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDVfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmZGM0xiY0N4REZoOHZzbXpjaFdZamJNdDV2L1JLbGF5TFg2UUc4MUo3WTQ5NmQ4UndHSkxoK1pGRXZhbGNQQ0dqZUt2VHBKV1lHY3EreXZib3ViakNnPT0K",
+      "size": 53856531,
+      "sha256": "83b8725f909962ac4671ab63dceb0b5fdb98f59522be2463c3dd0c36ff8538c7"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.45",
+    "sequence": 44,
+    "signed_at": "2026-12-26T08:35:17Z",
+    "expires_at": "2027-02-24T08:35:17Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
