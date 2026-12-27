@@ -1,0 +1,36 @@
+{
+  "version": "2.0.46",
+  "notes": "# Beta 1.0.46 · December 2026\n\n## New things you can do\n- The evening email overview names who sent the newsletters it put away.\n\n## Things that behave better\n- Brevier recognizes the passwords it saved for sign-ins; before, it refused its own.\n- After an update of the computer-use helper, Brevier says when saved passwords need to be typed again.\n- A school sign-in that asks for your password on a second page works again.\n",
+  "pub_date": "2026-12-27T08:05:20Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.46/Brevier-Server_2.0.46_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdWxEajNOV1hVNTJCM0J2SFNzL0s4TklaTXJEcWtWdkdJMFlRdmtmczBwL2lic3dmdzNpVEZTd3BBY3Q2Ykc2YW5mT0NNTUcybXE0enR6Z3M0TmJzQUE9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgzNTg3MjAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpNOWx3LzFhUjVhOXVhb1pYNmZwMlhxN3hWaWtoY2RlOUtXRDN0bU8zVHRlRkV6Tk04cVk3MnpueG5CNk91T2tGNHE5eVpPekUxWGNicWt0YTNjc1ZEQT09Cg==",
+      "size": 52352130,
+      "sha256": "e0eb26b1c2f2c3407256ded666c0fc15b2b87eec14ee5dfe61ac3ea891bbd88f"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.46/Brevier-Server_2.0.46_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ3p4THFBQ0NDRkZLaGdLOUIrcGVSM0pQdkdQM3l0UFk0SUxnRjVNYWx0cDEzeXFJUzN0d1BjZTBnZ0o3ck1ZSzRYTWkyWEQ4aHlHbTNNZGZLdGFyUU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgzNTg3MjAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmgxWHdVTUJ3WWZ0SDZKTkZ3UHE3Uk9ZdVFOQTF5UGZpMFpDdkVFekw5WTE5OGJkVzA3NUN1MklxRDNFb2s3UlU2Q05zcFhGSGVvcVJsRDhvUVB2WUJnPT0K",
+      "size": 53826339,
+      "sha256": "bf645e75fd171f9f168cf3af1ed73a64f17660deea315089a91dfb39bd8ef27e"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.46",
+    "sequence": 45,
+    "signed_at": "2026-12-27T08:05:20Z",
+    "expires_at": "2027-02-25T08:05:20Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
