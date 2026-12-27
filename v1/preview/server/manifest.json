@@ -1,28 +1,28 @@
 {
-  "version": "2.0.45",
-  "notes": "# Beta 1.0.45 · December 2026\n\n## New things you can do\n- Brevier tells you when your Mac can't be reached from your other devices because Tailscale is signed out or switched off, and reminds you from two weeks before its Tailscale sign-in ends.\n\n## Things that behave better\n- After you send a message, the chat follows the reply to its end until you scroll up.\n- The warning before your agents' Claude sign-in lapses now goes by the earliest day it can happen, and Settings shows that day.\n- When a routine's script runs out of time, everything it started stops with it.\n- Changing the server's access token also ends phone alerts for the phones that used the old one.\n- The menu-bar app checks on the server once a minute, so it does less in the background.\n",
-  "pub_date": "2026-12-26T08:35:17Z",
+  "version": "2.0.46",
+  "notes": "# Beta 1.0.46 · December 2026\n\n## New things you can do\n- The evening email overview names who sent the newsletters it put away.\n\n## Things that behave better\n- Brevier recognizes the passwords it saved for sign-ins; before, it refused its own.\n- After an update of the computer-use helper, Brevier says when saved passwords need to be typed again.\n- A school sign-in that asks for your password on a second page works again.\n",
+  "pub_date": "2026-12-27T08:05:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.45/Brevier-Server_2.0.45_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdnhhZzVVTWdLZ1VldE10ZHRsMTR6cFNFcVNobzIrYTVqWWZpVklGajBpTkhGc2hlbm85MEZ2bVFPZWJqNGxDTGMxNTJXMkxFZlRBeER5NHd2MDg2QXM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgyNzQxMTcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDVfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpNMTViYVVzbkpVWENKRDFSZURqcVBnL1pqbUdKWW9uVXBLdENPSUtCTUNvL1ZveVNOdUU3Y2R6aWsrS3l3QzRlR0NWQ01jSTRNLzJLVmFYeU9BNzNCQT09Cg==",
-      "size": 52415173,
-      "sha256": "0b4425a03c7ed0e807551c6bdbe3bfd0ea6d2e38db0fad48c7188d525f0351b9"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.46/Brevier-Server_2.0.46_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdWxEajNOV1hVNTJCM0J2SFNzL0s4TklaTXJEcWtWdkdJMFlRdmtmczBwL2lic3dmdzNpVEZTd3BBY3Q2Ykc2YW5mT0NNTUcybXE0enR6Z3M0TmJzQUE9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgzNTg3MjAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDZfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpNOWx3LzFhUjVhOXVhb1pYNmZwMlhxN3hWaWtoY2RlOUtXRDN0bU8zVHRlRkV6Tk04cVk3MnpueG5CNk91T2tGNHE5eVpPekUxWGNicWt0YTNjc1ZEQT09Cg==",
+      "size": 52352130,
+      "sha256": "e0eb26b1c2f2c3407256ded666c0fc15b2b87eec14ee5dfe61ac3ea891bbd88f"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.45/Brevier-Server_2.0.45_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcHZyQk5uK2E1YmhNTXNBWExMVDh1dmFFNlZ3TTh4TXBaSzBtL3J3aWh5VzhLTHdmaHhiS2J4UVlUMWJxUlJSVXMzT1JUVHF6WkhKcmlPQlNhMENuZ2s9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgyNzQxMTcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDVfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmZGM0xiY0N4REZoOHZzbXpjaFdZamJNdDV2L1JLbGF5TFg2UUc4MUo3WTQ5NmQ4UndHSkxoK1pGRXZhbGNQQ0dqZUt2VHBKV1lHY3EreXZib3ViakNnPT0K",
-      "size": 53856531,
-      "sha256": "83b8725f909962ac4671ab63dceb0b5fdb98f59522be2463c3dd0c36ff8538c7"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.46/Brevier-Server_2.0.46_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ3p4THFBQ0NDRkZLaGdLOUIrcGVSM0pQdkdQM3l0UFk0SUxnRjVNYWx0cDEzeXFJUzN0d1BjZTBnZ0o3ck1ZSzRYTWkyWEQ4aHlHbTNNZGZLdGFyUU09CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgzNTg3MjAJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDZfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmgxWHdVTUJ3WWZ0SDZKTkZ3UHE3Uk9ZdVFOQTF5UGZpMFpDdkVFekw5WTE5OGJkVzA3NUN1MklxRDNFb2s3UlU2Q05zcFhGSGVvcVJsRDhvUVB2WUJnPT0K",
+      "size": 53826339,
+      "sha256": "bf645e75fd171f9f168cf3af1ed73a64f17660deea315089a91dfb39bd8ef27e"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "server",
-    "name": "Beta 1.0.45",
-    "sequence": 44,
-    "signed_at": "2026-12-26T08:35:17Z",
-    "expires_at": "2027-02-24T08:35:17Z",
+    "name": "Beta 1.0.46",
+    "sequence": 45,
+    "signed_at": "2026-12-27T08:05:20Z",
+    "expires_at": "2027-02-25T08:05:20Z",
     "update_from": {
       "kind": "any"
     },
