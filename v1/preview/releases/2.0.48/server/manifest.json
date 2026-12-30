@@ -1,0 +1,36 @@
+{
+  "version": "2.0.48",
+  "notes": "# Beta 1.0.48 · December 2026\n\n## Computer use\n- When an agent uses your email in a browser, it now always asks before it sets up forwarding, a filter or an automatic reply, changes who can open your mailbox, blocks a sender or answers an invitation, even if you only asked it to read.\n- The checks on web pages now cover every browser Brevier knows and web apps installed from them, not only the six main ones.\n",
+  "pub_date": "2026-12-30T08:09:51Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.48/Brevier-Server_2.0.48_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcjlBR2lINlI0SWZyeW1rSFI2Q1hTNEtKZ21FUksxOUp1MHVFV29SVkZoZmxLWWl4aVJLSXIwcktyUlR4NVh1WWs2WTF5QUxxSDdtZEtoMi9uN09ZUW89CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTgxOTEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDhfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negprZ2l5allBNHlvNjYwYkpqelczVTVKaDFrU0g5NlltaGJHVjA1V2xLakI0b2xHSHpHUXJ4YTY3SHFYY3RzUzNHYkJTV25lRGp1U0ljVXpEQkF5V2FEdz09Cg==",
+      "size": 52374393,
+      "sha256": "7668baf2e249a52baaa0751d60177d69269823015a109059688137dfc32d1888"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.48/Brevier-Server_2.0.48_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqdFZsMGRvN0tvaFVGQm9Pd2NJZjY5UzhFRGIrTE9XR2Z6SG92Zm93ZnBBVlZYZEFNZ1pYV28xdEtoUWtsMDRIamxIcXJ1Uk0vWFFJRE53Y2VVeThvUWc9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTgxOTEJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDhfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6Clo4SEt2MkR4T2ZlZmRpTERCTS9uKzRzV0NDZ0NkblNjYXF4S0ZMTTcxeEJ6Y3NlVWxlMjhwRVpDaTBFeEpjbFVGcTNQa2t1NWNVWnJhQUdta3djT0RBPT0K",
+      "size": 53840056,
+      "sha256": "fee31bd3617dd90454c8b721c0c42e0a59824aff03f22c1cc1b845f7bddc6a9f"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.48",
+    "sequence": 47,
+    "signed_at": "2026-12-30T08:09:51Z",
+    "expires_at": "2027-02-28T08:09:51Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
