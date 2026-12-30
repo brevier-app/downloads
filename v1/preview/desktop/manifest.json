@@ -1,22 +1,22 @@
 {
-  "version": "2.0.46",
-  "notes": "# Beta 1.0.46 · December 2026\n\n## New things you can do\n- The evening email overview names who sent the newsletters it put away.\n\n## Things that behave better\n- Brevier recognizes the passwords it saved for sign-ins; before, it refused its own.\n- After an update of the computer-use helper, Brevier says when saved passwords need to be typed again.\n- A school sign-in that asks for your password on a second page works again.\n",
-  "pub_date": "2026-12-27T08:05:20Z",
+  "version": "2.0.47",
+  "notes": "# Beta 1.0.47 · December 2026\n\n## New things you can do\n- When you change schools, move Canvas to the new one: remove the Canvas package without deleting its data, then install it again with the new address. The earlier school's files are kept apart.\n- On a phone, you can send another message while a reply is still being written.\n- Telegram agents see which message you are replying to, and work they finish in the background is answered on Telegram too.\n\n## Things that behave better\n- When something can't be loaded, Brevier says so in plain words, with the details folded away, instead of showing an empty list.\n- On a phone, a writeup you pick opens at the top of the screen instead of under the list.\n- Home's Today shows the day's emails in words.\n- On a phone with a weak connection, Brevier reconnects as soon as the link is back, keeps the words you hadn't sent, and never files the same message twice.\n- Every chat message gets an answer, or a line saying why not. An answer an agent wrote before using a tool stays in its reply, on Telegram too, and Stop also ends an agent that hangs.\n- Telegram replies wait out an outage instead of being lost, and after a crash Brevier tells you which message went unanswered.\n- Reading on Canvas by computer use no longer asks you before turning a page, zooming or opening a link.\n- Computer use sends, posts, deletes or buys without asking only when your own message asked for it. On a web page it now also asks before it archives, registers, drops or saves something.\n- In a routine, an agent asks before it deletes or ticks off more than three notes, reminders or events.\n- A device you remove is cut off at once, even in the middle of a request.\n- A server or a scheduler that stays broken is tried again for as long as it takes.\n- A routine that comes due while the server restarts now waits for it, and a failure you couldn't be told of is told later.\n- An update that goes wrong, or runs out of disk space, no longer leaves the server stopped.\n- Things you told your agents are no longer dropped when your Claude limit is reached.\n- The email check reads more kinds of mail, tells new mail first, and archives only what it told you.\n- When you move to another time zone, dismissed deadlines stay dismissed and every open app follows.\n",
+  "pub_date": "2026-12-30T06:27:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.46/Brevier_2.0.46_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa1gyWVQ0N0J1K3dlRFFsWTBERmM4a2FSRnduamVnM3JFNWR1dHBOeTJFRzBqQkN2cG9uV2J1Q1gzd1BXTEdxeHFYMDhqOWJqNlhPdEZrd2hWZHlIQVU9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTgzNTg3MjAJZmlsZTpCcmV2aWVyXzIuMC40Nl9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjNLZ01XdWoybUw3YXBSVnRLeDc1SzhjTlQrSkt1d0ViTU5PV21Hazhkd2VFbk1aK1JrcFBwRzE4VEF5WUlEMkloenM0cEoxdW5HTW96eHpFRDVQQ0R3PT0K",
-      "size": 5308149,
-      "sha256": "6038aaa5b227ca8e40d26c8b5b3d3d6b6f8548ecd936ebc0a3035ab8802878ca"
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.47/Brevier_2.0.47_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqa0JqUUgwRjBLdmZCRUE5RjU1Q3NaV2RKNTJXTU8raXlxb0NMSGpLOGk2eDNCeGRNS0JTUHoxN2NtRTAwNmFnUmdIMGZMSkNLZ01GNVhYNEZhYkhnUXM9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTIwNzcJZmlsZTpCcmV2aWVyXzIuMC40N19kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6Ck1aN0gydkFVUFliTTI4SmdZcFJLaEY5Qzl3bW9vbjlrWGdzM1BOTHJ4bjlpOVQ4OXNBb01DQWxrODNJR1NVVmthcU9OYk56ZW1wM0IzcXRpUDQwY0JnPT0K",
+      "size": 5310615,
+      "sha256": "ec05ff10412239d0bb39d6d8613b3a8fc33bbd2ff8adae6277e474a2921bb75b"
     }
   },
   "brevier": {
     "channel": "preview",
     "component": "desktop",
-    "name": "Beta 1.0.46",
-    "sequence": 45,
-    "signed_at": "2026-12-27T08:05:20Z",
-    "expires_at": "2027-02-25T08:05:20Z",
+    "name": "Beta 1.0.47",
+    "sequence": 46,
+    "signed_at": "2026-12-30T06:27:57Z",
+    "expires_at": "2027-02-28T06:27:57Z",
     "update_from": {
       "kind": "any"
     },
