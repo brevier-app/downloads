@@ -1,0 +1,28 @@
+{
+  "version": "2.0.48",
+  "notes": "# Beta 1.0.48 · December 2026\n\n## Computer use\n- When an agent uses your email in a browser, it now always asks before it sets up forwarding, a filter or an automatic reply, changes who can open your mailbox, blocks a sender or answers an invitation, even if you only asked it to read.\n- The checks on web pages now cover every browser Brevier knows and web apps installed from them, not only the six main ones.\n",
+  "pub_date": "2026-12-30T08:09:51Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.48/Brevier_2.0.48_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqcWcxandkbDlUaG0zbUE1aTZFa3ZmWDlIcTNnMHZHT1NjTmdFZUowcDkyT0NlSGVLaFNSSTdjVUZmaUhnM0tydEU0ZW1YaUVXWExjdG5ZZUFnQnZUZzA9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTgxOTEJZmlsZTpCcmV2aWVyXzIuMC40OF9kYXJ3aW4tYWFyY2g2NC5hcHAudGFyLmd6CjVkTXN5VEwyOSttYnRydTMzVzRQTUZ3TVhzTDNVQy94czVhUnpYSk1iQk0rZzlidWRJSUZpdmRBUnlSQ1VDZXQ1SkdiQ3RURFVOakFyQ0wvTWhBUkFRPT0K",
+      "size": 5310201,
+      "sha256": "c6d223302f1a7182ebfc536fe2751db9d4145b70dff64d540d2374b174df54e9"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "desktop",
+    "name": "Beta 1.0.48",
+    "sequence": 47,
+    "signed_at": "2026-12-30T08:09:51Z",
+    "expires_at": "2027-02-28T08:09:51Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    }
+  }
+}
