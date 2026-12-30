@@ -1,0 +1,36 @@
+{
+  "version": "2.0.47",
+  "notes": "# Beta 1.0.47 · December 2026\n\n## New things you can do\n- When you change schools, move Canvas to the new one: remove the Canvas package without deleting its data, then install it again with the new address. The earlier school's files are kept apart.\n- On a phone, you can send another message while a reply is still being written.\n- Telegram agents see which message you are replying to, and work they finish in the background is answered on Telegram too.\n\n## Things that behave better\n- When something can't be loaded, Brevier says so in plain words, with the details folded away, instead of showing an empty list.\n- On a phone, a writeup you pick opens at the top of the screen instead of under the list.\n- Home's Today shows the day's emails in words.\n- On a phone with a weak connection, Brevier reconnects as soon as the link is back, keeps the words you hadn't sent, and never files the same message twice.\n- Every chat message gets an answer, or a line saying why not. An answer an agent wrote before using a tool stays in its reply, on Telegram too, and Stop also ends an agent that hangs.\n- Telegram replies wait out an outage instead of being lost, and after a crash Brevier tells you which message went unanswered.\n- Reading on Canvas by computer use no longer asks you before turning a page, zooming or opening a link.\n- Computer use sends, posts, deletes or buys without asking only when your own message asked for it. On a web page it now also asks before it archives, registers, drops or saves something.\n- In a routine, an agent asks before it deletes or ticks off more than three notes, reminders or events.\n- A device you remove is cut off at once, even in the middle of a request.\n- A server or a scheduler that stays broken is tried again for as long as it takes.\n- A routine that comes due while the server restarts now waits for it, and a failure you couldn't be told of is told later.\n- An update that goes wrong, or runs out of disk space, no longer leaves the server stopped.\n- Things you told your agents are no longer dropped when your Claude limit is reached.\n- The email check reads more kinds of mail, tells new mail first, and archives only what it told you.\n- When you move to another time zone, dismissed deadlines stay dismissed and every open app follows.\n",
+  "pub_date": "2026-12-30T06:27:57Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.47/Brevier-Server_2.0.47_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqbkx4WjdNVjFtc2luSGgxeUJGVmF0RXhaTmZDVHBDUVZKSFEzOGFDUk5QT0VyRGYwWVUrdXdxVE5na05LS2tub2w1OENmcyszMlFhSzFHWjZBeW5IZ0k9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTIwNzcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDdfZGFyd2luLWFhcmNoNjQuYXBwLnRhci5negpJVXhYT3kzNk1DVW93SkM2TTZPS2U2NWVwYm1yRm0vZys2NzBQV2lPWEpzekVpYlpGcmxJU3JiWHE3MEdDNlY4bUZpOHJQcitSYUlFVmNuNE1rSEhBQT09Cg==",
+      "size": 52371165,
+      "sha256": "6f25f5adabd54200f53d3351e3eac7ceb5269ad9f4d8419996e764b906aaf43f"
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/brevier-app/downloads/releases/download/v2.0.47/Brevier-Server_2.0.47_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIGJyZXZpZXIgc2VjcmV0IGtleQpSVVJKMWRqSFNDTEFqZ3hWU2lmRExqWERxcXltTjhmZHBIbHRRZlBRcVhkQTZrWkVjMkxxbEJHdFVMVHk5ZTFPTkR0YkNIYVV2WmxNUjlsaWQrdGQyb2p3SlJCemdTbVFhQWs9CnRydXN0ZWQgY29tbWVudDogdGltZXN0YW1wOjE3OTg2MTIwNzcJZmlsZTpCcmV2aWVyLVNlcnZlcl8yLjAuNDdfZGFyd2luLXg4Nl82NC5hcHAudGFyLmd6CmNoZW9oZWtKcTBTNEZ6d0RRZTZGcGZOS0diQnFLWW5vNTdnNW1GbUhtMTI5c2pvTHBwM1VRNHp1YUN3QkQyQlpIWmV4ZHBLeHM3WVRtQkIvMFNsUkFBPT0K",
+      "size": 53839798,
+      "sha256": "2395ac7310c81140833104f8cdfd1617baa7b03d8c03198f2f3e7068474eb66b"
+    }
+  },
+  "brevier": {
+    "channel": "preview",
+    "component": "server",
+    "name": "Beta 1.0.47",
+    "sequence": 46,
+    "signed_at": "2026-12-30T06:27:57Z",
+    "expires_at": "2027-02-28T06:27:57Z",
+    "update_from": {
+      "kind": "any"
+    },
+    "withdrawn": [],
+    "pairs_with": {
+      "oldest": "2.0.3"
+    },
+    "data_format": 10,
+    "min_macos": "13.0"
+  }
+}
